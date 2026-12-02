@@ -1,0 +1,3590 @@
+{
+  "INTRO~32n0lyn6uc2p": {
+    "source": "Thank you for agreeing to participate in this survey. Your views are important to us and your answers will be kept in strict confidence.<br/><br/>To begin, click on the button below. As you move through the survey, please use the buttons at the bottom of each screen. Do not use your browser buttons.<br/><br/>If you would like to pause the survey to return to it later, simply close the browser window and click on your original link to return.",
+    "translations": {
+      "Bulgarian": "Благодарим ви, че се съгласихте да участвате в това проучване. Вашите мнения са важни за нас и отговорите ви ще бъдат запазени в строга конфиденциалност.<br/><br/>За да започнете, кликнете върху бутона по-долу. Докато преминавате през проучването, моля, използвайте бутоните в долната част на всеки екран. Не използвайте бутоните на браузъра си.<br/><br/>Ако искате да поставите проучването на пауза и да се върнете към него по-късно, просто затворете прозореца на браузъра и кликнете върху оригиналния си линк, за да се върнете.",
+      "Turkish": "Bu araştırmaya katılmayı kabul ettiğiniz için teşekkür ederiz. Görüşleriniz bizim için önemlidir ve yanıtlarınız kesinlikle gizli tutulacaktır.<br/><br/>Başlamak için aşağıdaki düğmeye tıklayın. Anket boyunca ilerlerken lütfen her ekranın altındaki düğmeleri kullanın. Tarayıcınızın düğmelerini kullanmayın.<br/><br/>Ankete ara verip daha sonra geri dönmek isterseniz, tarayıcı penceresini kapatmanız ve geri dönmek için orijinal bağlantınıza tıklamanız yeterlidir.",
+      "Serbian": "Hvala vam što ste pristali da učestvujete u ovom istraživanju. Vaše mišljenje nam je važno, a vaši odgovori će se čuvati u strogoj tajnosti.<br/><br/>Za početak, kliknite na dugme ispod. Dok prolazite kroz ankete, koristite dugmad na dnu svakog ekrana. Nemojte koristiti dugmad vašeg pretraživača.<br/><br/>Ako želite da pauzirate ankete i vratite se kasnije, jednostavno zatvorite prozor pretraživača i kliknite na vaš originalni link da biste se vratili."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRIVACY~ah3g4wu6t1hp": {
+    "source": "Participation in this survey is voluntary.<br/><br/>Your responses will be used to perform our research and prepare reports and analyses for our clients. We will keep your information confidential and will only share it with trusted third parties who are required to keep this information confidential. Neither your name nor any other identifying information will be used in any reports or analyses that we prepare for our clients.<br/><br/>For more information about how your data in connection with this survey is used, please visit our Privacy Statement <a href=\"{#QINTRO_PrivacyLink.Label}\" target=\"_blank\">here</a>.<br/><br/>Are you aware of the privacy policy and do you AGREE that we can proceed with the interview?",
+    "translations": {
+      "Bulgarian": "Участието в това проучване е доброволно.<br/><br/>Вашите отговори ще бъдат използвани за извършване на нашето изследване и подготовка на отчети и анализи за нашите клиенти. Ние ще пазим вашата информация конфиденциална и ще я споделяме само с доверени трети страни, които са задължени да я пазят в тайност. Нито вашето име, нито каквато и да е друга идентифицираща информация ще бъде използвана в отчети или анализи, които подготвяме за нашите клиенти.<br/><br/>За повече информация относно начина, по който се използват вашите данни във връзка с това проучване, моля, посетете нашата Декларация за поверителност <a href=\"{#QINTRO_PrivacyLink.Label}\" target=\"_blank\">тук</a>.<br/><br/>Запознати ли сте с политиката за поверителност и СЪГЛАСНИ ли сте да продължим с интервюто?",
+      "Turkish": "Bu araştırmaya katılım gönüllülük esasına dayanmaktadır.<br/><br/>Yanıtlarınız araştırmamızı yürütmek ve müşterilerimiz için raporlar ve analizler hazırlamak amacıyla kullanılacaktır. Bilgileriniz gizli tutulacak ve yalnızca bu bilgileri gizli tutmakla yükümlü olan güvenilir üçüncü taraflarla paylaşılacaktır. Müşterilerimiz için hazırladığımız hiçbir raporda veya analizde adınız veya sizi tanımlayan başka hiçbir bilgi kullanılmayacaktır.<br/><br/>Bu anketle bağlantılı olarak verilerinizin nasıl kullanıldığı hakkında daha fazla bilgi için lütfen <a href=\"{#QINTRO_PrivacyLink.Label}\" target=\"_blank\">buradaki</a> Gizlilik Bildirimimizi ziyaret edin.<br/><br/>Gizlilik politikasından haberdar mısınız ve görüşmeye devam etmemizi KABUL ediyor musunuz?",
+      "Serbian": "Učešće u ovom istraživanju je dobrovoljno.<br/><br/>Vaši odgovori će se koristiti za sprovođenje našeg istraživanja i pripremu izveštaja i analiza za naše klijente. Vaše podatke ćemo čuvati kao povjerljive i delićemo ih samo sa pouzdanim trećim stranama koje su u obavezi da ove podatke čuvaju kao povjerljive. Ni vaše ime ni bilo koji drugi identifikacioni podaci neće se koristiti ni u jednom izveštaju ili analizi koju pripremamo za naše klijente.<br/><br/>Za više informacija o tome kako se koriste vaši podaci u vezi sa ovim istraživanjem, posetite našu Izjavu o privatnosti <a href=\"{#QINTRO_PrivacyLink.Label}\" target=\"_blank\">ovde</a>.<br/><br/>Da li ste upoznati sa politikom privatnosti i da li se SLAŽETE da možemo da nastavimo sa intervjuom?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRIVACY~1~owpi4p491fmq": {
+    "source": "Agree",
+    "translations": {
+      "Bulgarian": "Съгласен/а съм",
+      "Turkish": "Kabul ediyorum",
+      "Serbian": "Slažem se"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRIVACY~2~pqtcv8sy7y7j": {
+    "source": "Disagree",
+    "translations": {
+      "Bulgarian": "Не съм съгласен/а",
+      "Turkish": "Kabul etmiyorum",
+      "Serbian": "Ne slažem se"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~la1aqvzq1afd": {
+    "source": "Please indicate from which part of the country you reside.",
+    "translations": {
+      "Bulgarian": "Моля, посочете от коя част на страната пребивавате.",
+      "Turkish": "Lütfen ülkenin hangi bölgesinde ikamet ettiğinizi belirtin.",
+      "Serbian": "Molimo vas da navedete iz kog dela zemlje dolazite."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~1~e7zemekqb6ae": {
+    "source": "Sofia",
+    "translations": {
+      "Bulgarian": "София",
+      "Turkish": "Sofya",
+      "Serbian": "Sofija"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~2~ucfw2ra3eiqb": {
+    "source": "Blagoevgrad",
+    "translations": {
+      "Bulgarian": "Благоевград",
+      "Turkish": "Blagoevgrad",
+      "Serbian": "Blagoevgrad"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~3~9n1kllrbtzrf": {
+    "source": "Burgas",
+    "translations": {
+      "Bulgarian": "Бургас",
+      "Turkish": "Burgaz",
+      "Serbian": "Burgas"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~4~znumm8x5xsqt": {
+    "source": "Dobric",
+    "translations": {
+      "Bulgarian": "Добрич",
+      "Turkish": "Dobriç",
+      "Serbian": "Dobrič"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~5~o60jfm18zkmc": {
+    "source": "Gabrovo",
+    "translations": {
+      "Bulgarian": "Габрово",
+      "Turkish": "Gabrovo",
+      "Serbian": "Gabrovo"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~6~hr4w18k4eyg8": {
+    "source": "Haskovo",
+    "translations": {
+      "Bulgarian": "Хасково",
+      "Turkish": "Haskovo",
+      "Serbian": "Haskovo"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~7~3mjfzusxxxa4": {
+    "source": "Yambol",
+    "translations": {
+      "Bulgarian": "Ямбол",
+      "Turkish": "Yambol",
+      "Serbian": "Jambol"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~8~o0gi41m5r1fh": {
+    "source": "Kardžali",
+    "translations": {
+      "Bulgarian": "Кърджали",
+      "Turkish": "Kırcaali",
+      "Serbian": "Kardžali"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~9~w85ii0piko5b": {
+    "source": "Kjustendil",
+    "translations": {
+      "Bulgarian": "Кюстендил",
+      "Turkish": "Köstendil",
+      "Serbian": "Ćustendil"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~10~glw1nuzs5vip": {
+    "source": "Lovec",
+    "translations": {
+      "Bulgarian": "Ловеч",
+      "Turkish": "Loveç",
+      "Serbian": "Loveč"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~11~se7exde3krj2": {
+    "source": "Montana",
+    "translations": {
+      "Bulgarian": "Монтана",
+      "Turkish": "Montana",
+      "Serbian": "Montana"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~12~wqc5hhtabdtb": {
+    "source": "Pazardžik",
+    "translations": {
+      "Bulgarian": "Пазарджик",
+      "Turkish": "Pazarcık",
+      "Serbian": "Pazardžik"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~13~7ysg4q489jnr": {
+    "source": "Pernik",
+    "translations": {
+      "Bulgarian": "Перник",
+      "Turkish": "Pernik",
+      "Serbian": "Pernik"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~14~ev9l0ho97mn1": {
+    "source": "Pleven",
+    "translations": {
+      "Bulgarian": "Плевен",
+      "Turkish": "Plevne",
+      "Serbian": "Pleven"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~15~4em21lqjdjqi": {
+    "source": "Plovdiv",
+    "translations": {
+      "Bulgarian": "Пловдив",
+      "Turkish": "Filibe",
+      "Serbian": "Plovdiv"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~16~aewropx0hh05": {
+    "source": "Razgrad",
+    "translations": {
+      "Bulgarian": "Разград",
+      "Turkish": "Razgrad",
+      "Serbian": "Razgrad"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~17~18yak2r4j6vq": {
+    "source": "Ruse",
+    "translations": {
+      "Bulgarian": "Русе",
+      "Turkish": "Ruse",
+      "Serbian": "Ruse"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~18~hv2m595ub0yo": {
+    "source": "Silistra",
+    "translations": {
+      "Bulgarian": "Силистра",
+      "Turkish": "Silistra",
+      "Serbian": "Silistra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~19~yjfrs17youcd": {
+    "source": "Sliven",
+    "translations": {
+      "Bulgarian": "Сливен",
+      "Turkish": "Sliven",
+      "Serbian": "Sliven"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~20~k36f253y2499": {
+    "source": "Smoljan",
+    "translations": {
+      "Bulgarian": "Смолян",
+      "Turkish": "Smolyan",
+      "Serbian": "Smoljan"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~21~wkllofqkpkj5": {
+    "source": "Stara Zagora",
+    "translations": {
+      "Bulgarian": "Стара Загора",
+      "Turkish": "Stara Zagora",
+      "Serbian": "Stara Zagora"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~22~adp2l6mr4j4m": {
+    "source": "Šumen",
+    "translations": {
+      "Bulgarian": "Шумен",
+      "Turkish": "Šumen",
+      "Serbian": "Šumen"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~23~50l0ilchmp2a": {
+    "source": "Targovište",
+    "translations": {
+      "Bulgarian": "Търговище",
+      "Turkish": "Targovište",
+      "Serbian": "Targovište"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~24~e4bifkgf3zsf": {
+    "source": "Varna",
+    "translations": {
+      "Bulgarian": "Варна",
+      "Turkish": "Varna",
+      "Serbian": "Varna"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~25~b050gc7r79v4": {
+    "source": "Veliko Tarnovo",
+    "translations": {
+      "Bulgarian": "Велико Търново",
+      "Turkish": "Veliko Tarnovo",
+      "Serbian": "Veliko Trnovo"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~26~awaoaxkip3zl": {
+    "source": "Vidin",
+    "translations": {
+      "Bulgarian": "Видин",
+      "Turkish": "Vidin",
+      "Serbian": "Vidin"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~27~y8inwdamtfpg": {
+    "source": "Vraca",
+    "translations": {
+      "Bulgarian": "Враца",
+      "Turkish": "Vraca",
+      "Serbian": "Vraca"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "REGION~NONE~sycgslv2qh7p": {
+    "source": "None of the above",
+    "translations": {
+      "Bulgarian": "Никое от посочените по-горе",
+      "Turkish": "Hiçbiri",
+      "Serbian": "Ništa od navedenog"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "GENDER~3j1mhnghqsuk": {
+    "source": "Please record your gender",
+    "translations": {
+      "Bulgarian": "Моля, посочете своя пол",
+      "Turkish": "Lütfen cinsiyetinizi belirtin",
+      "Serbian": "Molimo unesite svoj pol"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "GENDER~1~qcfvlqr3abn3": {
+    "source": "Male",
+    "translations": {
+      "Bulgarian": "Мъжки",
+      "Turkish": "Erkek",
+      "Serbian": "Muški"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "GENDER~2~z48sa5hgtkq1": {
+    "source": "Female",
+    "translations": {
+      "Bulgarian": "Женски",
+      "Turkish": "Kadın",
+      "Serbian": "Ženski"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "GENDER~3~ovl5cntjfjgu": {
+    "source": "Other",
+    "translations": {
+      "Bulgarian": "Друг",
+      "Turkish": "Diğer",
+      "Serbian": "Drugi"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "GENDER~4~lshhuxfrq6wc": {
+    "source": "Prefer not to disclose",
+    "translations": {
+      "Bulgarian": "Предпочитам да не посочвам",
+      "Turkish": "Belirtmek istemiyorum",
+      "Serbian": "Želim da se izjasnim"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~p1ks8dtkxdse": {
+    "source": "Which age group from the below list do you belong to?",
+    "translations": {
+      "Bulgarian": "Към коя възрастова група от списъка по-долу принадлежите?",
+      "Turkish": "Aşağıdaki yaş gruplarından hangisine dahilsiniz?",
+      "Serbian": "U koju starosnu grupu sa liste ispod spadate?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~1~xl74o0dqk66x": {
+    "source": "Below 15 years",
+    "translations": {
+      "Bulgarian": "Под 15 години",
+      "Turkish": "15 yaş altı",
+      "Serbian": "Ispod 15 godina"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~2~zu87rfgpij08": {
+    "source": "15 - 17 years",
+    "translations": {
+      "Bulgarian": "15 - 17 години",
+      "Turkish": "15 - 17 yaş",
+      "Serbian": "15 - 17 godina"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~3~333tnqjqgc2f": {
+    "source": "18 - 19 years",
+    "translations": {
+      "Bulgarian": "18 - 19 години",
+      "Turkish": "18 - 19 yaş",
+      "Serbian": "18 - 19 godina"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~4~xn4zpm4q3ov5": {
+    "source": "20 - 24 years",
+    "translations": {
+      "Bulgarian": "20 - 24 години",
+      "Turkish": "20 - 24 yaş",
+      "Serbian": "20 - 24 godine"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~5~xpaevpkqull4": {
+    "source": "25 - 29 years",
+    "translations": {
+      "Bulgarian": "25 - 29 години",
+      "Turkish": "25 - 29 yaş",
+      "Serbian": "25 - 29 godina"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~6~cj5gbzv0pqka": {
+    "source": "30 - 34 years",
+    "translations": {
+      "Bulgarian": "30 - 34 години",
+      "Turkish": "30 - 34 yaş",
+      "Serbian": "30 - 34 godine"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~7~2zrglsh0x78f": {
+    "source": "35 - 39 years",
+    "translations": {
+      "Bulgarian": "35 - 39 години",
+      "Turkish": "35 - 39 yaş",
+      "Serbian": "35 - 39 godina"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~8~zdz5t0uctje4": {
+    "source": "40 - 49 years",
+    "translations": {
+      "Bulgarian": "40 - 49 години",
+      "Turkish": "40 - 49 yaş",
+      "Serbian": "40 - 49 godina"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~9~iha8afbyckf6": {
+    "source": "50 - 65 years",
+    "translations": {
+      "Bulgarian": "50 - 65 години",
+      "Turkish": "50 - 65 yaş",
+      "Serbian": "50 - 65 godina"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AGE~10~xrpb7a2cmswv": {
+    "source": "Over 65 years",
+    "translations": {
+      "Bulgarian": "Над 65 години",
+      "Turkish": "65 yaş üstü",
+      "Serbian": "Preko 65 godina"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "DECISION_MAKER~2ovh81w3ri93": {
+    "source": "Thinking about household shopping, which of these statements best applies to you?",
+    "translations": {
+      "Bulgarian": "Ако помислите за пазаруването за домакинството, кое от следните твърдения се отнася най-добре за вас?",
+      "Turkish": "Hanehalkı alışverişi düşünüldüğünde, aşağıdaki ifadelerden hangisi sizin için en geçerlidir?",
+      "Serbian": "Kada je reč o kupovini za domaćinstvo, koja od sledećih izjava se najbolje odnosi na Vas?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "DECISION_MAKER~1~ff1amlc0onn9": {
+    "source": "I am the person who is mostly responsible for most of the food, grocery and personal care shopping for this household",
+    "translations": {
+      "Bulgarian": "Аз съм човекът, който нося основната отговорност за пазаруването на храни, стоки за ежедневието и лична хигиена за това домакинство",
+      "Turkish": "Bu hanehalkı için gıda, bakkaliye ve kişisel bakım alışverişlerinin çoğundan genellikle sorumlu olan benim",
+      "Serbian": "Ja sam osoba koja je uglavnom odgovorna za većinu kupovine hrane, namirnica i proizvoda za ličnu negu za ovo domaćinstvo"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "DECISION_MAKER~2~igi8s5pu47p6": {
+    "source": "I am not the person who most often does the household shopping, but I do frequently buy food, grocery and personal care items for this household, or often actively participate in deciding what should be bought",
+    "translations": {
+      "Bulgarian": "Аз не съм човекът, който най-често пазарува за домакинството, но често купувам храни, стоки за ежедневието и лична хигиена за него или често участвам активно в вземането на решения какво да бъде закупено",
+      "Turkish": "Hanehalkı alışverişini en sık yapan kişi değilim, ancak bu hanehalkı için sıklıkla gıda, bakkaliye ve kişisel bakım ürünleri satın alıyorum veya ne satın alınacağına karar verilmesinde aktif olarak sıkça katılıyorum",
+      "Serbian": "Ja nisam osoba koja najčešće obavlja kupovinu za domaćinstvo, ali često kupujem hranu, namirnice i proizvode za ličnu negu za ovo domaćinstvo, ili često aktivno učestvujem u odlučivanju šta treba da se kupi"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "DECISION_MAKER~3~8y3wb4axbkju": {
+    "source": "I only sometimes buy, or participate in deciding what food, grocery and personal care items should be bought for the household",
+    "translations": {
+      "Bulgarian": "Само понякога купувам или участвам в решаването какви храни, стоки за ежедневието и лична хигиена трябва да бъдат закупени за домакинството",
+      "Turkish": "Hanehalkı için hangi gıda, bakkaliye ve kişisel bakım ürünlerinin alınacağını yalnızca bazen satın alırım veya satın alınmasına karar verilmesine katılırım",
+      "Serbian": "Ja samo ponekad kupujem, ili učestvujem u odlučivanju o tome koja hrana, namirnice i proizvodi za ličnu negu treba da se kupe za domaćinstvo"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "DECISION_MAKER~4~6x387gerk2hw": {
+    "source": "I never, or hardly ever, do such shopping for the household",
+    "translations": {
+      "Bulgarian": "Никога или почти никога не извършвам такова пазаруване за домакинството",
+      "Turkish": "Hanehalkı için bu tür alışverişleri asla veya neredeyse hiç yapmam",
+      "Serbian": "Nikada, ili skoro nikada, ne obavljam takvu kupovinu za domaćinstvo"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~f937mzi0tdry": {
+    "source": "Which of these types of stores have you visited in the past 7 days?<br/><br/>{#Ins_MultiMsg.Label}",
+    "translations": {
+      "Bulgarian": "Кои от следните видове магазини сте посетили през последните 7 дни?<br/><br/>{#Ins_MultiMsg.Label}",
+      "Turkish": "Son 7 gün içinde bu mağaza türlerinden hangilerini ziyaret ettiniz?<br/><br/>{#Ins_MultiMsg.Label}",
+      "Serbian": "Koje ste od ovih vrsta prodavnica posetili u poslednjih 7 dana?<br/><br/>{#Ins_MultiMsg.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~1~4akwu7k3oryv": {
+    "source": "Hypermarkets",
+    "translations": {
+      "Bulgarian": "Хипермаркети",
+      "Turkish": "Hipermarketler",
+      "Serbian": "Hipermarketi"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~2~9ud9btcidu0n": {
+    "source": "Supermarkets",
+    "translations": {
+      "Bulgarian": "Супермаркети",
+      "Turkish": "Süpermarketler",
+      "Serbian": "Supermarketi"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~3~ywmmh5uc64aw": {
+    "source": "Supermarkets in Department Stores",
+    "translations": {
+      "Bulgarian": "Супермаркети в универсални магазини",
+      "Turkish": "Mağazalar içindeki süpermarketler",
+      "Serbian": "Supermarketi u robnim kućama"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~4~0bsjx2k46jwc": {
+    "source": "Department Stores/Departmental Store",
+    "translations": {
+      "Bulgarian": "Универсални магазини",
+      "Turkish": "Büyük mağazalar / Çok katlı mağazalar",
+      "Serbian": "Robne kuće / Robne prodavnice"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~5~8rhq9yhymqi1": {
+    "source": "Convenience Stores",
+    "translations": {
+      "Bulgarian": "Магазини за бързо хранене / Малки квартални магазини (Convenience Stores)",
+      "Turkish": "Bakkallar / Mini marketler / Konvenyens mağazalar",
+      "Serbian": "Mini marketi / Prodavnice mešovite robe"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~6~nx6mg713rbld": {
+    "source": "Convenience Stores IN petrol / gas stations / Petrol Marts / Service Stations",
+    "translations": {
+      "Bulgarian": "Услуги / магазини в бензиностанции / бензиностанции / магазини към бензиностанции",
+      "Turkish": "Benzin İstasyonlarındaki Marketler / Benzin İstasyonları / Petrol Marketleri / Servis İstasyonları",
+      "Serbian": "Prodavnice mešovite robe na benzinskim stanicama / Pumpe / Petrol Mart / Servisne stanice"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~7~s8hgqh5pk731": {
+    "source": "Personal Care / Drugstores / Western Pharmacies",
+    "translations": {
+      "Bulgarian": "Магазини за лична хигиена / Аптеки / Западни аптеки",
+      "Turkish": "Kişisel Bakım / Eczaneler / Modern Eczaneler",
+      "Serbian": "Drogerije / Apoteke zapadnog tipa"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~8~914ip6743lnv": {
+    "source": "Large Discount Stores",
+    "translations": {
+      "Bulgarian": "Големи дискаунтъри",
+      "Turkish": "Büyük İndirim Marketleri",
+      "Serbian": "Veliki diskunti"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~9~wrsuvigzifhh": {
+    "source": "Minimarts",
+    "translations": {
+      "Bulgarian": "Минимаркети",
+      "Turkish": "Mini Marketler",
+      "Serbian": "Minimarketi"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~10~lwcoa5b3s9jt": {
+    "source": "Personal Care/Cosmetics Shops",
+    "translations": {
+      "Bulgarian": "Магазини за лична хигиена / козметика",
+      "Turkish": "Kişisel Bakım / Kozmetik Mağazaları",
+      "Serbian": "Prodavnice lične nege / kozmetike"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~11~druzwu81ndle": {
+    "source": "Confectionery Shops/Confectioner",
+    "translations": {
+      "Bulgarian": "Сладкарници / Сладкар",
+      "Turkish": "Şekerleme Dükkanları / Şekerlemeci",
+      "Serbian": "Poslastičarnice / Slastičari"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~12~41oitfy8i593": {
+    "source": "Health Supplement Special Outlets",
+    "translations": {
+      "Bulgarian": "Специализирани магазини за здравни добавки",
+      "Turkish": "Sağlık Takviyesi Özel Satış Noktaları",
+      "Serbian": "Specijalizovane prodavnice zdravih suplemenata"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~13~4mpzwou3msrw": {
+    "source": "Traditional Grocery / Provision Stores / Grocery Store / Traditional Store (Waroeng) / Sundry",
+    "translations": {
+      "Bulgarian": "Традиционен хранителен магазин / Магазин за хранителни стоки / Традиционен магазин / Смесен магазин",
+      "Turkish": "Geleneksel Bakkal / Erzak Mağazaları / Bakkaliye / Geleneksel Mağaza (Waroeng) / Hırdavat-Gıda",
+      "Serbian": "Tradicionalne mešovite prodavnice / Prodavnice prehrambene robe / Tradicionalna radnja (Varoeng) / Mešovita roba"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~14~no5n3e2h5niz": {
+    "source": "Wet Markets",
+    "translations": {
+      "Bulgarian": "Общински пазари / Зеленчукови пазари",
+      "Turkish": "Semt Pazarları / Yaş Sebze Meyve Pazarları",
+      "Serbian": "Zelene pijace"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~15~8r4wgti7808r": {
+    "source": "Other local store types (eg. Chinese Medical Halls)",
+    "translations": {
+      "Bulgarian": "Други видове местни магазини (напр. китайски магазини за билкови лекарства)",
+      "Turkish": "Diğer yerel mağaza türleri (örn. Çin Tıbbı Salonları)",
+      "Serbian": "Drugi tipovi lokalnih prodavnica (npr. kineske apoteke / biljne apoteke)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~16~y6bjrk4il7ob": {
+    "source": "Vegetable Vendor / Vegetable Cart / Pickup vendor / Fruit &amp; Veggie Shop",
+    "translations": {
+      "Bulgarian": "Зеленчуков магазин / Зеленчукова количка / Подвижен щанд / Магазин за плодове и зеленчуци",
+      "Turkish": "Sebze Satıcısı / Sebze Arabası / Seyyar Satıcı / Meyve ve Sebze Dükkanı",
+      "Serbian": "Ulični prodavac povrća / Prikolica sa povrćem / Pokretni prodavac / Prodavnica voća i povrća"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~17~wriyczl9stpe": {
+    "source": "Night Markets",
+    "translations": {
+      "Bulgarian": "Нощни пазари",
+      "Turkish": "Gece Pazarları",
+      "Serbian": "Noćne pijace"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~18~54qu5fzsyq1f": {
+    "source": "Online Shopping (Internet shopping mall/ Home shopping etc.)",
+    "translations": {
+      "Bulgarian": "Онлайн пазаруване (интернет мол / телевизионно пазаруване и др.)",
+      "Turkish": "İnternet Üzerinden Alışveriş (İnternet alışveriş siteleri / Televizyondan alışveriş vb.)",
+      "Serbian": "Internet kupovina (Internet tržni centri / Kupovina od kuće itd.)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~19~4maumrokx90d": {
+    "source": "Wholesale market/Neighborhood Wholesalers/Modern Wholesaler",
+    "translations": {
+      "Bulgarian": "Пазар на едро / Квартални търговци на едро / Модерен търговец на едро",
+      "Turkish": "Toptancı Hali / Mahalle Toptancıları / Modern Toptancı",
+      "Serbian": "Veleprodajna pijaca / Lokalni veletrgovci / Moderni veletrgovac"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~20~9p9zlk7bzljc": {
+    "source": "Fish Shop/Butcher/Vendor/Fish Cart/ Fish Stall/Seafood Hall",
+    "translations": {
+      "Bulgarian": "Магазин за риба / Месарница / Търговец / Количка за риба / Щанд за риба / Зала за морски дарове",
+      "Turkish": "Balıkçı / Kasap / Satıcı / Balık Arabası / Balık Tezgahı / Deniz Ürünleri Salonu",
+      "Serbian": "Ribarnica / Mesara / Prodavac / Prikolica sa ribom / Tezga sa ribom / Hala morskih plodova"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~22~9h38615v3b5t": {
+    "source": "Butcher/Butchery Shop",
+    "translations": {
+      "Bulgarian": "Месар / Месарница",
+      "Turkish": "Kasap / Kasap Dükkanı",
+      "Serbian": "Mesara / Radnja mesa"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~23~5pi15m8na69r": {
+    "source": "Bakeries/Bakery",
+    "translations": {
+      "Bulgarian": "Пекарни / Пекарна",
+      "Turkish": "Fırınlar / Pastane",
+      "Serbian": "Pekare / Peciva"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~24~paic8d3p493z": {
+    "source": "Liquor Stores / Bottle Shops",
+    "translations": {
+      "Bulgarian": "Магазини за алкохол / Специализирани магазини за алкохол",
+      "Turkish": "İçki Mağazaları / Şel/Tekel Bayileri",
+      "Serbian": "Specijalizovane prodavnice pića / Wine & Liquor shop"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P7D1~25~34p2kzo2hx2k": {
+    "source": "Kiosk/Open markets",
+    "translations": {
+      "Bulgarian": "Киоск / Открити пазари",
+      "Turkish": "Kiosk / Açık Pazar yerleri",
+      "Serbian": "Kiosci / Otvorene pijace"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P4W1~crsi9ut3sjf3": {
+    "source": "And which store types have you visited in the past 4 weeks?<br/><br/>{#Ins_MultiMsg.Label}",
+    "translations": {
+      "Bulgarian": "И кои видове магазини сте посетили през последните 4 седмици?<br/><br/>{#Ins_MultiMsg.Label}",
+      "Turkish": "Ve son 4 hafta içinde hangi mağaza türlerini ziyaret ettiniz?<br/><br/>{#Ins_MultiMsg.Label}",
+      "Serbian": "I koje ste tipove prodavnica posetili u protekle 4 nedelje?<br/><br/>{#Ins_MultiMsg.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P4W1~OTH~7qzvvv4jrz85": {
+    "source": "{#Ins_Others.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Others.label}",
+      "Turkish": "{#Ins_Others.label}",
+      "Serbian": "{#Ins_Others.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P4W1~NONE~4uqab6sfgbjj": {
+    "source": "{#Ins_NoneDoNotShop.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_NoneDoNotShop.label}",
+      "Turkish": "{#Ins_NoneDoNotShop.label}",
+      "Serbian": "{#Ins_NoneDoNotShop.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P4W1~DK~ek62ssr7lvjd": {
+    "source": "{#Ins_DK.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_DK.label}",
+      "Turkish": "{#Ins_DK.label}",
+      "Serbian": "{#Ins_DK.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OCC~c2kn0bylcqgo": {
+    "source": "Which of these store types are ones that you occasionally visit?<br/><br/>{#Ins_MultiMsg.Label}",
+    "translations": {
+      "Bulgarian": "Кои от тези видове магазини посещавате от време на време?<br/><br/>{#Ins_MultiMsg.Label}",
+      "Turkish": "Bu mağaza türlerinden hangilerini ara sıra ziyaret ediyorsunuz?<br/><br/>{#Ins_MultiMsg.Label}",
+      "Serbian": "Koje od ovih tipova prodavnica povremeno posećujete?<br/><br/>{#Ins_MultiMsg.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OCC~OTH~5cxbqqumpdmz": {
+    "source": "{#Ins_Others.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Others.label}",
+      "Turkish": "{#Ins_Others.label}",
+      "Serbian": "{#Ins_Others.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OCC~NONE~oubaa61kbnh6": {
+    "source": "{#Ins_NoneDoNotShop.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_NoneDoNotShop.label}",
+      "Turkish": "{#Ins_NoneDoNotShop.label}",
+      "Serbian": "{#Ins_NoneDoNotShop.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OCC~DK~n2emixplysux": {
+    "source": "{#Ins_DK.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_DK.label}",
+      "Turkish": "{#Ins_DK.label}",
+      "Serbian": "{#Ins_DK.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PREF1~5ye8w3e5drnd": {
+    "source": "Now could you tell me which of these types of stores would be the one where you normally buy most of your food and grocery items?<br/><br/><strong>Please select the type of store where you spend most of your food, grocery and personal care budget - it may or may not be the place you visit most often.</strong>",
+    "translations": {
+      "Bulgarian": "Сега бихте ли казали кой от тези видове магазини е този, от който обикновено купувате по-голямата част от хранителните си стоки и стоки за ежедневието?<br/><br/><strong>Моля, изберете типа магазин, в който харчите най-голяма част от бюджета си за храна, хранителни стоки и лична хигиена – това може или да не е мястото, което посещавате най-често.</strong>",
+      "Turkish": "Şimdi bu mağaza türlerinden hangisinin, gıda ve bakkaliye/market alışverişlerinizin çoğunu normalde yaptığınız yer olduğunu söyleyebilir misiniz?<br/><br/><strong>Lütfen gıda, market ve kişisel bakım bütçenizin çoğunu harcadığınız mağaza türünü seçin; burası en sık ziyaret ettiğiniz yer olabilir de olmayabilir de.</strong>",
+      "Serbian": "Sada možete li mi reći u kom od ovih tipova prodavnica obično kupujete većinu hrane i namirnica?<br/><br/><strong>Izaberite tip prodavnice u kojoj trošite najveći deo svog budžeta za hranu, namirnice i ličnu negu – to može, ali ne mora biti mesto koje najčešće posećujete.</strong>"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PREF1~OTH~9as5k7skjvng": {
+    "source": "{#Ins_Others.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Others.label}",
+      "Turkish": "{#Ins_Others.label}",
+      "Serbian": "{#Ins_Others.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PREF1~NONE~tkddd0z6o2vz": {
+    "source": "{#Ins_NoneDoNotShop.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_NoneDoNotShop.label}",
+      "Turkish": "{#Ins_NoneDoNotShop.label}",
+      "Serbian": "{#Ins_NoneDoNotShop.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PREF1~DK~yuxy0qri6f3c": {
+    "source": "{#Ins_DK.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_DK.label}",
+      "Turkish": "{#Ins_DK.label}",
+      "Serbian": "{#Ins_DK.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INTRO_SUPERMARKET~e85mu7g4wox8": {
+    "source": "Now I’d like you to think just about the bigger stores that sell a wide variety of food and grocery items, such as supermarkets or hypermarkets",
+    "translations": {
+      "Bulgarian": "Сега бих искал/а да помислите само за по-големите магазини, които предлагат голямо разнообразие от храни и стоки за бита, като супермаркети или хипермаркети",
+      "Turkish": "Şimdi, süpermarketler veya hipermarketler gibi çok çeşitli gıda ve market ürünleri satan daha büyük mağazaları düşünmenizi istiyorum",
+      "Serbian": "Sada bih voleo/la da razmislite o većim prodavnicama koje prodaju širok asortiman hrane i namirnica, kao što su supermarketi ili hipermarketi"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TOM~lhppxbdz3l6j": {
+    "source": "Thinking about supermarkets or hypermarkets, which store/retailer first comes to mind?<br/>{#Ins_SingleOpenMsg.label}",
+    "translations": {
+      "Bulgarian": "Ако помислите за супермаркети или хипермаркети, кой магазин/търговец на дребно се сещате първи?<br/>{#Ins_SingleOpenMsg.label}",
+      "Turkish": "Süpermarketler veya hipermarketler düşünüldüğünde, aklınıza ilk olarak hangi mağaza/perakendeci geliyor?<br/>{#Ins_SingleOpenMsg.label}",
+      "Serbian": "Kada razmišljate o supermarketima ili hipermarketima, koja vam prodavnica/trgovac prva pada na pamet?<br/>{#Ins_SingleOpenMsg.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "UBAW~qfjk030gwp57": {
+    "source": "Please list the names of any other supermarkets or hypermarkets that you can think of? They may or may not be ones you shop at.<br/>{#Ins_OtherMsg.label}",
+    "translations": {
+      "Bulgarian": "Моля, избройте имената на всички други супермаркети или хипермаркети, за които се сещате. Това може или да не са местата, където пазарувате.<br/>{#Ins_OtherMsg.label}",
+      "Turkish": "Aklınıza gelen diğer süpermarket veya hipermarketlerin adlarını lütfen listeleyin. Bunlar alışveriş yaptığınız yerler olabilir de olmayabilir de.<br/>{#Ins_OtherMsg.label}",
+      "Serbian": "Navedite imena bilo kojih drugih supermarketa ili hipermarketa kojih možete da se setite. To mogu, ali ne moraju biti prodavnice u kojima kupujete.<br/>{#Ins_OtherMsg.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~oynk6367p7q4": {
+    "source": "Now looking at this list of stores people buy food and grocery items from.<br/>Which of these stores are ones you have heard of before?<br/><br/>{#Ins_MultiMsgAlreadyMentioned.Label}<br/><br/>{#Ins_ABAW.Response.Label}",
+    "translations": {
+      "Bulgarian": "Сега, поглеждайки този списък с магазини, от които хората купуват храни и стоки за бита.<br/>Кои от тези магазини са тези, за които сте чували преди?<br/><br/>{#Ins_MultiMsgAlreadyMentioned.Label}<br/><br/>{#Ins_ABAW.Response.Label}",
+      "Turkish": "Şimdi insanların gıda ve market ürünleri satın aldığı bu mağazalar listesine baktığımızda.<br/>Bu mağazalardan hangilerini daha önce duydunuz?<br/><br/>{#Ins_MultiMsgAlreadyMentioned.Label}<br/><br/>{#Ins_ABAW.Response.Label}",
+      "Serbian": "Sada pogledajte ovu listu prodavnica u kojima ljudi kupuju hranu i namirnice.<br/>Za koje od ovih prodavnica ste već čuli?<br/><br/>{#Ins_MultiMsgAlreadyMentioned.Label}<br/><br/>{#Ins_ABAW.Response.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~1~8yixueeejchl": {
+    "source": "Lidl",
+    "translations": {
+      "Bulgarian": "Lidl",
+      "Turkish": "Lidl",
+      "Serbian": "Lidl"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~2~z6s1m078w9t7": {
+    "source": "Kaufland",
+    "translations": {
+      "Bulgarian": "Kaufland",
+      "Turkish": "Kaufland",
+      "Serbian": "Kaufland"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~3~p1udo2zcfc2f": {
+    "source": "Billa",
+    "translations": {
+      "Bulgarian": "Billa",
+      "Turkish": "Billa",
+      "Serbian": "Billa"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~4~3zbs4bp384k3": {
+    "source": "Aldi",
+    "translations": {
+      "Bulgarian": "Aldi",
+      "Turkish": "Aldi",
+      "Serbian": "Aldi"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~5~ctz369bs1p8r": {
+    "source": "Tesco",
+    "translations": {
+      "Bulgarian": "Tesco",
+      "Turkish": "Tesco",
+      "Serbian": "Tesco"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~6~wvf6aa1jjq8d": {
+    "source": "Carrefour",
+    "translations": {
+      "Bulgarian": "Carrefour",
+      "Turkish": "Carrefour",
+      "Serbian": "Carrefour"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~7~6zgg44gibpfk": {
+    "source": "Auchan",
+    "translations": {
+      "Bulgarian": "Auchan",
+      "Turkish": "Auchan",
+      "Serbian": "Auchan"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~8~gzytahib2zrq": {
+    "source": "Spar",
+    "translations": {
+      "Bulgarian": "Spar",
+      "Turkish": "Spar",
+      "Serbian": "Spar"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~9~6cl92ykdgwjb": {
+    "source": "Penny",
+    "translations": {
+      "Bulgarian": "Penny",
+      "Turkish": "Penny",
+      "Serbian": "Penny"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~10~xv75i43fr3zp": {
+    "source": "Intermarché",
+    "translations": {
+      "Bulgarian": "Intermarché",
+      "Turkish": "Intermarché",
+      "Serbian": "Intermarché"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~11~flqbemin9ksr": {
+    "source": "Edeka",
+    "translations": {
+      "Bulgarian": "Edeka",
+      "Turkish": "Edeka",
+      "Serbian": "Edeka"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~12~q12gstv0abad": {
+    "source": "Rewe",
+    "translations": {
+      "Bulgarian": "Rewe",
+      "Turkish": "Rewe",
+      "Serbian": "Rewe"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~13~9vsy7no7gg66": {
+    "source": "Coop",
+    "translations": {
+      "Bulgarian": "Coop",
+      "Turkish": "Coop",
+      "Serbian": "Coop"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~14~ip0nf5gk5lsw": {
+    "source": "Migros",
+    "translations": {
+      "Bulgarian": "Migros",
+      "Turkish": "Migros",
+      "Serbian": "Migros"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~15~7nnelpf5j5d1": {
+    "source": "Albert Heijn",
+    "translations": {
+      "Bulgarian": "Albert Heijn",
+      "Turkish": "Albert Heijn",
+      "Serbian": "Albert Heijn"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~OTH~75kbxydaf5se": {
+    "source": "{#Ins_Other.Label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Other.Label}",
+      "Turkish": "{#Ins_Other.Label}",
+      "Serbian": "{#Ins_Other.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ABAW~NONE~v9zp2uh89g0t": {
+    "source": "{#Ins_None.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_None.label}",
+      "Turkish": "{#Ins_None.label}",
+      "Serbian": "{#Ins_None.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P12M~20sx8uvj70dq": {
+    "source": "From the list below, which of these stores are ones that you have ever shopped at in the past 12 months?<br/><br/>{#Ins_MultiMsg.Label}<br/><br/>{#Ins_P12M.Response.Label}",
+    "translations": {
+      "Bulgarian": "От списъка по-долу, кои от тези магазини са тези, в които сте пазарували през последните 12 месеца?<br/><br/>{#Ins_MultiMsg.Label}<br/><br/>{#Ins_P12M.Response.Label}",
+      "Turkish": "Aşağıdaki listeden, son 12 ay içinde alışveriş yapmış olduğunuz mağazalar hangileridir?<br/><br/>{#Ins_MultiMsg.Label}<br/><br/>{#Ins_P12M.Response.Label}",
+      "Serbian": "Sa liste ispod, u kojim od ovih prodavnica ste kupovali u poslednjih 12 meseci?<br/><br/>{#Ins_MultiMsg.Label}<br/><br/>{#Ins_P12M.Response.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P12M~OTH~dx8caj7vm1iq": {
+    "source": "{#Ins_Other.Label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Other.Label}",
+      "Turkish": "{#Ins_Other.Label}",
+      "Serbian": "{#Ins_Other.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "P12M~NONE~3evel497bfhn": {
+    "source": "{#Ins_None.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_None.label}",
+      "Turkish": "{#Ins_None.label}",
+      "Serbian": "{#Ins_None.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "LAST_TRIP~8haumz1a37co": {
+    "source": "During your last visit, in which store did you shop/purchase your food products?",
+    "translations": {
+      "Bulgarian": "По време на последното си посещение, в кой магазин пазарувахте / закупихте хранителни продукти?",
+      "Turkish": "Son ziyaretinizde, gıda ürünlerinizi hangi mağazadan satın aldınız/alışveriş yaptınız?",
+      "Serbian": "Tokom vaše poslednje posete, u kojoj prodavnici ste kupovali/nabavljali prehrambene proizvode?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CONS~egv1bkp2kwn3": {
+    "source": "And which of these stores would you consider shopping at in the future?<br/><br/>{#Ins_CONS.Response.Label}",
+    "translations": {
+      "Bulgarian": "И в кой от тези магазини бихте обмислили да пазарувате в бъдеще?<br/><br/>{#Ins_CONS.Response.Label}",
+      "Turkish": "Peki bu mağazalardan hangilerinde gelecekte alışveriş yapmayı düşünürsünüz?<br/><br/>{#Ins_CONS.Response.Label}",
+      "Serbian": "I u kojoj od ovih prodavnica biste razmislili o kupovini u budućnosti?<br/><br/>{#Ins_CONS.Response.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CONS~OTH~losb645kg3mh": {
+    "source": "{#Ins_Other.Label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Other.Label}",
+      "Turkish": "{#Ins_Other.Label}",
+      "Serbian": "{#Ins_Other.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CONS~NONE~sawmf0he5dba": {
+    "source": "{#Ins_None.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_None.label}",
+      "Turkish": "{#Ins_None.label}",
+      "Serbian": "{#Ins_None.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "HARD~bpi1wl9nlzy4": {
+    "source": "And which of these would you say are stores that are simply too hard for you to get to, either because they are too far away, or because transport is difficult?<br/><br/>{#Ins_HARD.Response.Label}",
+    "translations": {
+      "Bulgarian": "И кои от тези според вас са магазини, до които просто ви е твърде трудно да стигнете, било защото са твърде далеч, или защото транспортът е труден?<br/><br/>{#Ins_HARD.Response.Label}",
+      "Turkish": "Peki bunlardan hangilerinin, ister çok uzakta oldukları ister ulaşım zor olduğu için gitmenin sizin açınızdan fazlasıyla zor olduğu mağazalar olduğunu söyleyebilirsiniz?<br/><br/>{#Ins_HARD.Response.Label}",
+      "Serbian": "I za koje od ovih prodavnica biste rekli da su vam jednostavno previše nedostupne, bilo zato što su suviše daleko ili zato što je prevoz otežan?<br/><br/>{#Ins_HARD.Response.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "HARD~OTH~mofbbnbj8xdr": {
+    "source": "{#Ins_Other.Label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Other.Label}",
+      "Turkish": "{#Ins_Other.Label}",
+      "Serbian": "{#Ins_Other.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "HARD~NONE~esa44ifxwmg1": {
+    "source": "{#Ins_None.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_None.label}",
+      "Turkish": "{#Ins_None.label}",
+      "Serbian": "{#Ins_None.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "DISLIKE~bct1nbk86pb7": {
+    "source": "And…Which of these stores do you dislike?<br/><br/>{#Ins_DISLIKED.Response.Label}",
+    "translations": {
+      "Bulgarian": "И… Кои от тези магазини не харесвате?<br/><br/>{#Ins_DISLIKED.Response.Label}",
+      "Turkish": "Ve… Bu mağazalardan hangilerinden hoşlanmıyorsunuz?<br/><br/>{#Ins_DISLIKED.Response.Label}",
+      "Serbian": "I… koje od ovih prodavnica ne volite?<br/><br/>{#Ins_DISLIKED.Response.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "DISLIKE~OTH~chehotzjb87e": {
+    "source": "{#Ins_Other.Label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Other.Label}",
+      "Turkish": "{#Ins_Other.Label}",
+      "Serbian": "{#Ins_Other.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "DISLIKE~NONE~8zqkb0fsgzwk": {
+    "source": "{#Ins_None.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_None.label}",
+      "Turkish": "{#Ins_None.label}",
+      "Serbian": "{#Ins_None.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "MOST~oakaj5s2a42d": {
+    "source": "Which of these supermarkets/hypermarkets do you visit most often?<br/><br/>{#Ins_MOST.Response.Label}",
+    "translations": {
+      "Bulgarian": "Кои от тези супермаркети/хипермаркети посещавате най-често?<br/><br/>{#Ins_MOST.Response.Label}",
+      "Turkish": "Bu süpermarketleri/hipermarketleri en sık hangisini ziyaret ediyorsunuz?<br/><br/>{#Ins_MOST.Response.Label}",
+      "Serbian": "Koje od ovih supermarketa/hipermarketa najčešće posećujete?<br/><br/>{#Ins_MOST.Response.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "MOST~OTH~70xnzruvs4nk": {
+    "source": "{#Ins_Other.Label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Other.Label}",
+      "Turkish": "{#Ins_Other.Label}",
+      "Serbian": "{#Ins_Other.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PREF~hf6kvvd4cahq": {
+    "source": "And which of these stores would you say is the one you actually prefer to do your shopping in? That is your favourite to go shopping in - although it may, or may not, be the one you actually shop in the most.<br/><br/>{#Ins_PREF.Response.Label}",
+    "translations": {
+      "Bulgarian": "А кой от тези магазини бихте казали, че е този, в който всъщност предпочитате да пазарувате? Това е Вашият любим магазин за пазаруване – въпреки че може или да не е този, в който пазарувате най-често.<br/><br/>{#Ins_PREF.Response.Label}",
+      "Turkish": "Ve bu mağazalardan alışveriş yapmayı gerçekten tercih edeceğinizi söyleyebileceğiniz hangisidir? Yani alışveriş yapmayı en sevdiğiniz yer - en çok alışveriş yaptığınız yer olabilir veya olmayabilir.<br/><br/>{#Ins_PREF.Response.Label}",
+      "Serbian": "A u kojoj od ovih prodavnica biste rekli da najviše volite da obavljate kupovinu? Odnosno, koja vam je omiljena za kupovinu – iako to možda jeste, a možda i nije prodavnica u kojoj najčešće kupujete.<br/><br/>{#Ins_PREF.Response.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PREF~OTH~eel8hj1mgieu": {
+    "source": "{#Ins_Other.Label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Other.Label}",
+      "Turkish": "{#Ins_Other.Label}",
+      "Serbian": "{#Ins_Other.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PREF~NONE~6swv2vc8d14s": {
+    "source": "{#Ins_None.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_None.label}",
+      "Turkish": "{#Ins_None.label}",
+      "Serbian": "{#Ins_None.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "RECOMM~tavqsoev6sbc": {
+    "source": "Now thinking about all these stores overall, if someone asked you for a suggestion, which supermarket/ hypermarket would you most recommend them to visit?<br/><br/>{#Ins_RECOM.Response.Label}",
+    "translations": {
+      "Bulgarian": "Като помислите за всички тези магазини като цяло, ако някой ви помоли за съвет, кой супермаркет/хипермаркет бихте му препоръчали най-много да посети?<br/><br/>{#Ins_RECOM.Response.Label}",
+      "Turkish": "Şimdi tüm bu mağazaları genel olarak düşündüğünüzde, biri sizden bir öneride bulunmanızı isteseydi, ziyaret etmelerini en çok hangi süpermarket/hipermarketi tavsiye ederdiniz?<br/><br/>{#Ins_RECOM.Response.Label}",
+      "Serbian": "Kada razmislite o svim ovim prodavnicama u celini, kada bi vam neko zatražio preporuku, koji supermarket/hipermarket biste mu najradije preporučili da poseti?<br/><br/>{#Ins_RECOM.Response.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "RECOMM~OTH~rshg69hugnlh": {
+    "source": "{#Ins_Other.Label}",
+    "translations": {
+      "Bulgarian": "{#Ins_Other.Label}",
+      "Turkish": "{#Ins_Other.Label}",
+      "Serbian": "{#Ins_Other.Label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "RECOMM~NONE~257w48lge3qw": {
+    "source": "{#Ins_None.label}",
+    "translations": {
+      "Bulgarian": "{#Ins_None.label}",
+      "Turkish": "{#Ins_None.label}",
+      "Serbian": "{#Ins_None.label}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~b5zilktqa5q2": {
+    "source": "Following are a list of statements about things people consider when shopping at supermarkets or hypermarkets. Please indicate below which statements you consider to be important when deciding which supermarkets or hypermarkets outlet to shop at.<br/><br/>{#Ins_CLAIMED.Response.Label}<input type=\"hidden\" name=\"gridType\" value=\"banked\" longest-scale-word=\"3\" />",
+    "translations": {
+      "Bulgarian": "По-долу е даден списък с твърдения за неща, които хората вземат предвид, когато пазаруват в супермаркети или хипермаркети. Моля, посочете по-долу кои твърдения смятате за важни, когато решавате в кой супермаркет или хипермаркет да пазарувате.<br/><br/>{#Ins_CLAIMED.Response.Label}<input type=\"hidden\" name=\"gridType\" value=\"banked\" longest-scale-word=\"3\" />",
+      "Turkish": "Aşağıda, insanların süpermarketlerden veya hipermarketlerden alışveriş yaparken dikkate aldığı hususlarla ilgili bir ifade listesi bulunmaktadır. Hangi süpermarket veya hipermarket şubesinden alışveriş yapacağınıza karar verirken aşağıdaki ifadelerden hangilerini önemli bulduğunuzu lütfen belirtin.<br/><br/>{#Ins_CLAIMED.Response.Label}<input type=\"hidden\" name=\"gridType\" value=\"banked\" longest-scale-word=\"3\" />",
+      "Serbian": "Sledi lista izjava o stvarima koje ljudi uzimaju u obzir prilikom kupovine u supermarketima ili hipermarketima. Molimo vas da u nastavku označite koje izjave smatrate važnim kada odlučujete u kom supermarketu ili hipermarketu ćete obaviti kupovinu.<br/><br/>{#Ins_CLAIMED.Response.Label}<input type=\"hidden\" name=\"gridType\" value=\"banked\" longest-scale-word=\"3\" />"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~1~47osux16ms1k": {
+    "source": "Has excellent customer service",
+    "translations": {
+      "Bulgarian": "Има отлично обслужване на клиентите",
+      "Turkish": "Mükemmel müşteri hizmetine sahip",
+      "Serbian": "Ima odličnu uslužnost kupaca"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~2~vuznaui98wwd": {
+    "source": "High quality products",
+    "translations": {
+      "Bulgarian": "Висококачествени продукти",
+      "Turkish": "Yüksek kaliteli ürünler",
+      "Serbian": "Visok kvalitet proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~3~o49lq4382iln": {
+    "source": "Has a wider variety of products",
+    "translations": {
+      "Bulgarian": "Има по-голямо разнообразие от продукти",
+      "Turkish": "Daha geniş bir ürün yelpazesine sahip",
+      "Serbian": "Ima veći izbor proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~4~iu3ol97a4mjn": {
+    "source": "Good sales, deals &amp; promotions",
+    "translations": {
+      "Bulgarian": "Добри разпродажби, оферти и &amp; промоции",
+      "Turkish": "İyi indirimler, fırsatlar ve &amp; promosyonlar",
+      "Serbian": "Dobre rasprodaje, ponude i &amp; promocije"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~5~xs2y5kjsowwx": {
+    "source": "Low prices for most items",
+    "translations": {
+      "Bulgarian": "Ниски цени за повечето артикули",
+      "Turkish": "Çoğu ürün için düşük fiyatlar",
+      "Serbian": "Niske cene većine artikala"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~6~txxf2gfru1et": {
+    "source": "Products are good value for money (i.e. acceptable quality with reasonable money)",
+    "translations": {
+      "Bulgarian": "Продуктите са с добро съотношение цена-качество (т.е. приемливо качество срещу разумна цена)",
+      "Turkish": "Ürünler fiyatına göre iyi bir değer sunuyor (yani makul bir parayla kabul edilebilir kalite)",
+      "Serbian": "Proizvodi nude dobru vrednost za novac (tj. prihvatljiv kvalitet za razumnu cenu)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~7~rjw70hz3b4y3": {
+    "source": "Are the first to have new products",
+    "translations": {
+      "Bulgarian": "Първи предлагат нови продукти",
+      "Turkish": "Yeni ürünlere ilk sahip olan",
+      "Serbian": "Prvi imaju nove proizvode"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~8~wkb7ktvvstc7": {
+    "source": "Provide enjoyable shopper experience",
+    "translations": {
+      "Bulgarian": "Осигуряват приятно пазаруване",
+      "Turkish": "Keyifli bir alışveriş deneyimi sunan",
+      "Serbian": "Pružaju uživanje u kupovini"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~9~ls4z3nvwnzd7": {
+    "source": "Convenient to get to",
+    "translations": {
+      "Bulgarian": "Удобни за достигане",
+      "Turkish": "Ulaşımı kolay",
+      "Serbian": "Lako su dostupni"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~10~os325hsy4rb6": {
+    "source": "High quality prepared meals/foods",
+    "translations": {
+      "Bulgarian": "Висококачествени готови ястия/храни",
+      "Turkish": "Yüksek kaliteli hazır yemekler/gıdalar sunan",
+      "Serbian": "Visokokvalitetna gotova jela/hrana"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~11~4m6zyi81ho6c": {
+    "source": "High quality fresh food",
+    "translations": {
+      "Bulgarian": "Висококачествена прясна храна",
+      "Turkish": "Yüksek kaliteli taze gıda sunan",
+      "Serbian": "Visokokvalitetna sveža hrana"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~12~mig8x7clanr4": {
+    "source": "Wide range of fruit and vegetables",
+    "translations": {
+      "Bulgarian": "Широка гама от плодове и зеленчуци",
+      "Turkish": "Geniş meyve ve sebze yelpazesine sahip",
+      "Serbian": "Širok asortiman voća i povrća"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~13~b8a39aan8k5y": {
+    "source": "Wide range of fresh fish and meat",
+    "translations": {
+      "Bulgarian": "Широка гама от прясна риба и месо",
+      "Turkish": "Geniş taze balık ve et yelpazesine sahip",
+      "Serbian": "Širok asortiman sveže ribe i mesa"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~14~ekww3dz4s1y6": {
+    "source": "Wide range of healthy and organic products",
+    "translations": {
+      "Bulgarian": "Широка гама от здравословни и био продукти",
+      "Turkish": "Geniş sağlıklı ve organik ürün yelpazesine sahip",
+      "Serbian": "Širok asortiman zdravih i organskih proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~15~hfxitl19qaq8": {
+    "source": "Offers their own brand of products, which is a good alternative to main brands",
+    "translations": {
+      "Bulgarian": "Предлагат собствена марка продукти, която е добра алтернатива на основните марки",
+      "Turkish": "Ana markalara iyi bir alternatif olan kendi markalı ürünlerini sunan",
+      "Serbian": "Nude sopstvenu robnu marku, koja predstavlja dobru alternativu vodećim brendovima"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~16~o9dlfnqxuerr": {
+    "source": "Has loyalty programs that reward regular purchase of products",
+    "translations": {
+      "Bulgarian": "Имат програми за лоялност, които възнаграждават редовните покупки на продукти",
+      "Turkish": "Düzenli ürün alışverişini ödüllendiren sadakat programlarına sahip",
+      "Serbian": "Imaju programe lojalnosti koji nagrađuju redovnu kupovinu proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~17~4y4xunoeqlk4": {
+    "source": "Well-presented product displays",
+    "translations": {
+      "Bulgarian": "Добре представени продуктови експозиции",
+      "Turkish": "İyi sunulmuş ürün teşhirlerine sahip",
+      "Serbian": "Dobro predstavljeni izlozi proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~18~3gs9mj13ckuy": {
+    "source": "Always have what I want in stock",
+    "translations": {
+      "Bulgarian": "Винаги имат това, което искам, в наличност",
+      "Turkish": "İstediğim ürünler her zaman stokta bulunan",
+      "Serbian": "Uvek imaju na stanju ono što želim"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~19~o43kpuqks1vc": {
+    "source": "Pleasant store environment",
+    "translations": {
+      "Bulgarian": "Приятна среда в магазина",
+      "Turkish": "Hoş bir mağaza ortamına sahip",
+      "Serbian": "Prijatno okruženje u prodavnici"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CLAIMED~20~kaz78vq68jgm": {
+    "source": "Clean and hygienic store",
+    "translations": {
+      "Bulgarian": "Чист и хигиеничен магазин",
+      "Turkish": "Temiz ve hijyenik mağazaya sahip",
+      "Serbian": "Čista i higijenska prodavnica"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ASSOC~7sco9v7q0rpm": {
+    "source": "Thinking about the same statements again, please indicate which stores you associate with each of the statements. There are no right or wrong answers - we are interested only in your opinion. For each statement, you can select as many stores as you like.<br/><br/>{#Ins_ASSOC.Response.Label}\n    \n    <div id=\"rg_container\"></div>{module}",
+    "translations": {
+      "Bulgarian": "Като помислите отново за същите твърдения, моля, посочете кои магазини свързвате с всяко от тях. Няма правилни или грешни отговори – интересуваме се само от вашето мнение. За всяко твърдение можете да изберете толкова магазини, колкото желаете.<br/><br/>{#Ins_ASSOC.Response.Label}\n    \n    <div id=\"rg_container\"></div>{module}",
+      "Turkish": "Aynı ifadeleri tekrar düşünerek, her bir ifadeyi hangi mağazalarla ilişkilendirdiğinizi lütfen belirtin. Doğru veya yanlış cevap yoktur; yalnızca sizin görüşünüzle ilgileniyoruz. Her ifade için dilediğiniz kadar mağaza seçebilirsiniz.<br/><br/>{#Ins_ASSOC.Response.Label}\n    \n    <div id=\"rg_container\"></div>{module}",
+      "Serbian": "Razmišljajući ponovo o istim izjavama, navedite sa kojim prodavnicama povezujete svaku od izjava. Nema tačnih ili netačnih odgovora - zanima nas samo vaše mišljenje. Za svaku izjavu možete izabrati onoliko prodavnica koliko želite.<br/><br/>{#Ins_ASSOC.Response.Label}\n    \n    <div id=\"rg_container\"></div>{module}"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~9jmak55gpsb0": {
+    "source": "Have you done any of the following over the past year to manage prices?",
+    "translations": {
+      "Bulgarian": "Правили ли сте някое от следните неща през последната година, за да управлявате разходите си за цените?",
+      "Turkish": "Fiyatları yönetmek için geçtiğimiz yıl boyunca aşağıdakilerden herhangi birini yaptınız mı?",
+      "Serbian": "Da li ste uradili nešto od sledećeg tokom protekle godine da biste upravljali cenama?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~1~6f00psbjcc9m": {
+    "source": "Switch to a lower priced option",
+    "translations": {
+      "Bulgarian": "Преминаване към по-евтин вариант",
+      "Turkish": "Daha düşük fiyatlı bir seçeneğe geçmek",
+      "Serbian": "Prešli na opciju sa nižom cenom"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~2~r2u2fsmrnpx7": {
+    "source": "Select lowest priced product irrespective of brand",
+    "translations": {
+      "Bulgarian": "Избор на най-евтиния продукт, независимо от марката",
+      "Turkish": "Marka gözetmeksizin en düşük fiyatlı ürünü seçmek",
+      "Serbian": "Izabrali proizvod sa najnižom cenom bez obzira na brend"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~3~vp0atmkm2u8v": {
+    "source": "Monitor the cost of my overall basket of goods",
+    "translations": {
+      "Bulgarian": "Следене на разходите за общата ми кошница с стоки",
+      "Turkish": "Genel ürün sepetimin maliyetini takip etmek",
+      "Serbian": "Pratili troškove moje ukupne korpe sa robom"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~4~82rnygnqvwn1": {
+    "source": "Buy whatever brand is on promotion",
+    "translations": {
+      "Bulgarian": "Купуване на каквато и да е марка, която е на промоция",
+      "Turkish": "Hangi marka promosyondaysa onu satın almak",
+      "Serbian": "Kupovali bilo koji brend koji je na akciji"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~5~q0dcsz2dnul1": {
+    "source": "Only changed brands if the price of my preferred brand increases",
+    "translations": {
+      "Bulgarian": "Сменям марките само ако цената на предпочитаната ми марка се увеличи",
+      "Turkish": "Yalnızca tercih ettiğim markanın fiyatı artarsa marka değiştirdim",
+      "Serbian": "Menjam brendove samo ako poraste cena mog omiljenog brenda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~6~hgzx0cahsfky": {
+    "source": "Stop buying certain products to focus just on essentials",
+    "translations": {
+      "Bulgarian": "Спирам да купувам определени продукти, за да се фокусирам само върху най-необходимите",
+      "Turkish": "Yalnızca temel ihtiyaçlara odaklanmak için belirli ürünleri almayı bıraktım",
+      "Serbian": "Prekidam kupovinu određenih proizvoda da bih se fokusirao/la samo na ono najneophodnije"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~7~x6xabnt21cwv": {
+    "source": "Shop online to get better deals / save on gas / minimize trips to store",
+    "translations": {
+      "Bulgarian": "Правя покупки онлайн, за да намеря по-добри оферти / да спестя от гориво / да сведа до минимум ходенето до магазина",
+      "Turkish": "Daha iyi fırsatlar yakalamak / benzin tasarrufu yapmak / mağazaya yapılan gezileri en aza indirmek için internetten alışveriş yaptım",
+      "Serbian": "Kupujem onlajn da bih dobio/la bolje ponude / uštedeo/la na gorivu / smanjio/la broj odlazaka u prodavnicu"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~8~hknkf30qmly1": {
+    "source": "Bought smaller size of my brand to save money",
+    "translations": {
+      "Bulgarian": "Купувам по-малка разфасовка на моята марка, за да спестя пари",
+      "Turkish": "Para tasarrufu yapmak için markamın daha küçük boyutunu satın aldım",
+      "Serbian": "Kupovao/la sam manje pakovanje svog brenda da bih uštedeo/la novac"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~9~ktgkw2cx7jxe": {
+    "source": "Buy larger sizes",
+    "translations": {
+      "Bulgarian": "Купувам по-големи разфасовки",
+      "Turkish": "Daha büyük boyutlar satın alıyorum",
+      "Serbian": "Kupujem veća pakovanja"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~10~bbndqleqd1w4": {
+    "source": "Shop more often at discount/value/lower-priced stores",
+    "translations": {
+      "Bulgarian": "Пазарувам по-често в дискаунти / магазини за стоки с ниски цени",
+      "Turkish": "İndirimli / ucuz / daha düşük fiyatlı mağazalardan daha sık alışveriş yapıyorum",
+      "Serbian": "Češće kupujem u diskontima / povoljnijim prodavnicama / prodavnicama sa nižim cenama"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~11~ytfrdhz57yob": {
+    "source": "Substitute or trade-out for a lower priced alternative (e.g. a different cut of meat)",
+    "translations": {
+      "Bulgarian": "Замествам с алтернатива на по-ниска цена (напр. друга разфасовка или вид месо)",
+      "Turkish": "Daha düşük fiyatlı bir alternatifle değiştirdim veya takas ettim (ör. farklı bir et kesimi)",
+      "Serbian": "Zamenjujem proizvod jeftinijom alternativom (npr. drugačiji komad mesa)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~12~k2p74iay85cd": {
+    "source": "Use digital technologies (e.g. Mobile app) to find better deals",
+    "translations": {
+      "Bulgarian": "Използвам дигитални технологии (напр. мобилно приложение), за да намеря по-добри оферти",
+      "Turkish": "Daha iyi fırsatlar bulmak için dijital teknolojileri (örn. Mobil uygulama) kullandım",
+      "Serbian": "Koristim digitalne tehnologije (npr. mobilnu aplikaciju) da pronađem bolje ponude"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~13~hjrjixb4xb8m": {
+    "source": "Shop at stores with loyalty points/use loyalty points to manage spend",
+    "translations": {
+      "Bulgarian": "Пазарувам в магазини с точки за лоялност / използвам точки за лоялност, за да управлявам разходите си",
+      "Turkish": "Sadakat puanı veren mağazalardan alışveriş yaptım / harcamaları yönetmek için sadakat puanlarını kullandım",
+      "Serbian": "Kupujem u prodavnicama sa programom lojalnosti / koristim bodove lojalnosti da upravljam potrošnjom"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~14~7fq0dxg7ze8f": {
+    "source": "Stocking up or buying in bulk when my preferred brand goes on sale or promotion",
+    "translations": {
+      "Bulgarian": "Запасявам се или купувам на едро, когато предпочитаната ми марка е на разпродажба или промоция",
+      "Turkish": "Tercih ettiğim marka indirime veya kampanyaya girdiğinde stok yaptım veya toplu olarak satın aldım",
+      "Serbian": "Pravim zalihe ili kupujem na veliko kada je moj omiljeni brend na sniženju ili akciji"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~15~sn0rsao98kqu": {
+    "source": "Stick to my regular brands, irrespective of price",
+    "translations": {
+      "Bulgarian": "Придържам се към обичайните си марки, независимо от цената",
+      "Turkish": "Fiyattan bağımsız olarak her zamanki markalarıma sadık kalıyorum",
+      "Serbian": "Kupujem svoje uobičajene brendove bez obzira na cenu"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~OTH~4fhw4cl2dhtk": {
+    "source": "Other",
+    "translations": {
+      "Bulgarian": "Друго",
+      "Turkish": "Diğer",
+      "Serbian": "Ostalo"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PRICES~NONE~zhiw57lvu5kz": {
+    "source": "I have not changed how I shop",
+    "translations": {
+      "Bulgarian": "Не съм променил/а начина си на пазаруване",
+      "Turkish": "Alışveriş alışkanlıklarımı değiştirmedim",
+      "Serbian": "Nisam promenio/la način na koji kupujem"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CHANGES~5muxz8jyg2pt": {
+    "source": "What changes have you made?",
+    "translations": {
+      "Bulgarian": "Какви промени направихте?",
+      "Turkish": "Ne gibi değişiklikler yaptınız?",
+      "Serbian": "Koje ste promene napravili?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CHANGES~1~ahjnhf35p6ro": {
+    "source": "I am choosing cheaper store brands than before",
+    "translations": {
+      "Bulgarian": "Избирам по-евтини собствени марки на магазините от преди",
+      "Turkish": "Eskisine göre daha ucuz mağaza markalarını tercih ediyorum",
+      "Serbian": "Biram jeftinije robne marke prodavnica nego ranije"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CHANGES~2~q5j92khnbna9": {
+    "source": "I am choosing more premium store brands than before",
+    "translations": {
+      "Bulgarian": "Избирам по-висок клас собствени марки на магазините от преди",
+      "Turkish": "Eskisine göre daha premium mağaza markalarını tercih ediyorum",
+      "Serbian": "Biram premium robne marke prodavnica više nego ranije"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CHANGES~3~gor8dob0143y": {
+    "source": "I have stopped buying a particular store brand",
+    "translations": {
+      "Bulgarian": "Спрях да купувам определена собствена марка на магазин",
+      "Turkish": "Belirli bir mağaza markasını satın almayı bıraktım",
+      "Serbian": "Prekinuo/la sam kupovinu određene robne marke prodavnice"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CHANGES~OTH~dtn08muh3ltg": {
+    "source": "Others (Please specify)",
+    "translations": {
+      "Bulgarian": "Други (моля, уточнете)",
+      "Turkish": "Diğerleri (Lütfen belirtin)",
+      "Serbian": "Ostalo (molimo navedite)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TOPUP~xltm0qj89r0p": {
+    "source": "How often do you do regular top-up shopping, where you buy a few things?",
+    "translations": {
+      "Bulgarian": "Колко често правите допълнително пазаруване (за зареждане), при което купувате само няколко неща?",
+      "Turkish": "Birkaç parça ürün aldığınız düzenli ara alışverişleri ne sıklıkla yaparsınız?",
+      "Serbian": "Koliko često idete u redovnu dopunsku kupovinu, kada kupujete nekoliko stvari?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TOPUP~1~nrb22uk3291g": {
+    "source": "Daily",
+    "translations": {
+      "Bulgarian": "Ежедневно",
+      "Turkish": "Her gün",
+      "Serbian": "Svakodnevno"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TOPUP~2~0rvjfcsvh2m7": {
+    "source": "2 to 3 times a week",
+    "translations": {
+      "Bulgarian": "2 до 3 пъти седмично",
+      "Turkish": "Haftada 2 ila 3 kez",
+      "Serbian": "2 do 3 puta nedeljno"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TOPUP~3~yfgwcm3qltvx": {
+    "source": "Weekly",
+    "translations": {
+      "Bulgarian": "Всяка седмица",
+      "Turkish": "Haftada bir",
+      "Serbian": "Nedeljno"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TOPUP~4~a868g06zzjz3": {
+    "source": "Every 2 weeks",
+    "translations": {
+      "Bulgarian": "На всеки 2 седмици",
+      "Turkish": "2 günde bir",
+      "Serbian": "Svake 2 nedelje"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TOPUP~5~g7kjf196y6o6": {
+    "source": "Every month",
+    "translations": {
+      "Bulgarian": "Всеки месец",
+      "Turkish": "Ayda bir",
+      "Serbian": "Svakog meseca"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TOPUP~6~wzhw6pogi6m0": {
+    "source": "Less often",
+    "translations": {
+      "Bulgarian": "По-рядко",
+      "Turkish": "Daha seyrek",
+      "Serbian": "Ređe"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TOPUP~7~jrhs00gj9wq8": {
+    "source": "Never",
+    "translations": {
+      "Bulgarian": "Никога",
+      "Turkish": "Asla",
+      "Serbian": "Nikada"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TRANSPORT~f7raulntdzuf": {
+    "source": "Which means of transportation do you usually use for your main shopping?",
+    "translations": {
+      "Bulgarian": "Какви превозни средства обикновено използвате за основното си пазаруване?",
+      "Turkish": "Ana alışverişiniz için genellikle hangi ulaşım aracını kullanırsınız?",
+      "Serbian": "Koja prevozna sredstva obično koristite za glavnu kupovinu?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TRANSPORT~_1~1lewp8vpgpb9": {
+    "source": "By walking",
+    "translations": {
+      "Bulgarian": "Пеша",
+      "Turkish": "Yürüyerek",
+      "Serbian": "Pešice"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TRANSPORT~_2~kvg25djokbvq": {
+    "source": "Bicycle",
+    "translations": {
+      "Bulgarian": "Велосипед",
+      "Turkish": "Bisiklet",
+      "Serbian": "Bicikl"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TRANSPORT~_3~hjoh7xinmt02": {
+    "source": "Motorcycle",
+    "translations": {
+      "Bulgarian": "Мотоциклет",
+      "Turkish": "Motosiklet",
+      "Serbian": "Motocikl"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TRANSPORT~_4~dfxpcphumoxk": {
+    "source": "Car",
+    "translations": {
+      "Bulgarian": "Автомобил",
+      "Turkish": "Araba",
+      "Serbian": "Automobil"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TRANSPORT~_5~7e7hdu30vpj9": {
+    "source": "Public transportation (for e.g. bus, train)",
+    "translations": {
+      "Bulgarian": "Обществен транспорт (напр. автобус, влак)",
+      "Turkish": "Toplu taşıma (ör. otobüs, tren)",
+      "Serbian": "Javni prevoz (npr. autobus, voz)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TRANSPORT~_6~3to7bbybkc4y": {
+    "source": "Private transportation (for e.g. taxi / cab)",
+    "translations": {
+      "Bulgarian": "Частен транспорт (напр. такси)",
+      "Turkish": "Özel taşımacılık (ör. taksi)",
+      "Serbian": "Privatni prevoz (npr. taksi)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TRANSPORT~OTH~iv6tjxfbx9cb": {
+    "source": "Other (Please specify) ",
+    "translations": {
+      "Bulgarian": "Друго (моля, посочете) ",
+      "Turkish": "Diğer (Lütfen belirtin) ",
+      "Serbian": "Drugo (molimo navedite) "
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI1~89brmcwyqd52": {
+    "source": "Thinking about your grocery and personal care purchases during the last 4 weeks, have you used any AI agent/ tool (e.g., ChatGPT, Copilot, Gemini, Perplexity, Claude, Meta AI, Amazon Rufus, etc.) either before making a purchase or while shopping?",
+    "translations": {
+      "Bulgarian": "Като помислите за покупките си на хранителни стоки и лични грижи през последните 4 седмици, използвали ли сте някой AI агент/инструмент (напр. ChatGPT, Copilot, Gemini, Perplexity, Claude, Meta AI, Amazon Rufus и др.) преди да направите покупка или по време на пазаруване?",
+      "Turkish": "Son 4 hafta içindeki gıda ve kişisel bakım alışverişleriniz düşünüldüğünde, satın alma yapmadan önce veya alışveriş sırasında herhangi bir yapay zeka aracı/asistanı (örn. ChatGPT, Copilot, Gemini, Perplexity, Claude, Meta AI, Amazon Rufus vb.) kullandınız mı?",
+      "Serbian": "Razmišljajući o kupovini namirnica i proizvoda za ličnu negu tokom poslednje 4 nedelje, da li ste koristili bilo kog AI agenta/alat (npr. ChatGPT, Copilot, Gemini, Perplexity, Claude, Meta AI, Amazon Rufus, itd.) bilo pre obavljanja kupovine ili tokom same kupovine?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI1~1~uftrojkxu5s8": {
+    "source": "Yes",
+    "translations": {
+      "Bulgarian": "Да",
+      "Turkish": "Evet",
+      "Serbian": "Da"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI1~2~m6dhlqnnm3ms": {
+    "source": "No",
+    "translations": {
+      "Bulgarian": "Не",
+      "Turkish": "Hayır",
+      "Serbian": "Ne"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~v00xb6aj4zwd": {
+    "source": "Which AI agent(s)/tools have you used (either before making a purchase or while shopping)?",
+    "translations": {
+      "Bulgarian": "Кои AI агенти/инструменти сте използвали (преди да направите покупка или по време на пазаруване)?",
+      "Turkish": "Hangi yapay zeka asistanını/araçlarını kullandınız (satın alma yapmadan önce veya alışveriş sırasında)?",
+      "Serbian": "Koje AI agente/alate ste koristili (bilo pre obavljanja kupovine ili tokom same kupovine)?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~1~l5ghmuxqn5w3": {
+    "source": "ChatGPT",
+    "translations": {
+      "Bulgarian": "ChatGPT",
+      "Turkish": "ChatGPT",
+      "Serbian": "ChatGPT"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~2~eoqsjicqqzlh": {
+    "source": "Microsoft Copilot",
+    "translations": {
+      "Bulgarian": "Microsoft Copilot",
+      "Turkish": "Microsoft Copilot",
+      "Serbian": "Microsoft Copilot"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~3~00iyq5c6mlye": {
+    "source": "Google Gemini",
+    "translations": {
+      "Bulgarian": "Google Gemini",
+      "Turkish": "Google Gemini",
+      "Serbian": "Google Gemini"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~4~ryfl11v1xm1s": {
+    "source": "Perplexity",
+    "translations": {
+      "Bulgarian": "Perplexity",
+      "Turkish": "Perplexity",
+      "Serbian": "Perplexity"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~5~84n5da8f0d8g": {
+    "source": "Claude",
+    "translations": {
+      "Bulgarian": "Claude",
+      "Turkish": "Claude",
+      "Serbian": "Claude"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~6~8z8a2xz1kw9k": {
+    "source": "Meta AI (Instagram/WhatsApp)",
+    "translations": {
+      "Bulgarian": "Meta AI (Instagram/WhatsApp)",
+      "Turkish": "Meta AI (Instagram/WhatsApp)",
+      "Serbian": "Meta AI (Instagram/WhatsApp)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~7~k7pg2wic8kcq": {
+    "source": "Amazon Rufus",
+    "translations": {
+      "Bulgarian": "Amazon Rufus",
+      "Turkish": "Amazon Rufus",
+      "Serbian": "Amazon Rufus"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~OTH~w73lzox1eoho": {
+    "source": "Others",
+    "translations": {
+      "Bulgarian": "Други",
+      "Turkish": "Diğerleri",
+      "Serbian": "Ostalo"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI2~NONE~jlo0h7axqgsa": {
+    "source": "None of the above",
+    "translations": {
+      "Bulgarian": "Никое от посочените по-горе",
+      "Turkish": "Hiçbiri",
+      "Serbian": "Ništa od navedenog"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~rhikg6ydgdzj": {
+    "source": "Why did you use AI agent(s)/tools in the last 4 weeks?",
+    "translations": {
+      "Bulgarian": "Защо използвахте AI агенти/инструменти през последните 4 седмици?",
+      "Turkish": "Son 4 hafta içinde neden yapay zeka aracını/araçlarını kullandınız?",
+      "Serbian": "Zašto ste koristili AI agente/alate u poslednje 4 nedelje?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~1~e6f8eaty03p5": {
+    "source": "Compare features across brands / products",
+    "translations": {
+      "Bulgarian": "Сравняване на характеристики между марки / продукти",
+      "Turkish": "Markalar / ürünler arasında özellikleri karşılaştırmak",
+      "Serbian": "Upoređivanje karakteristika brendova / proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~2~nz2ruaczc61r": {
+    "source": "Compare pricing across brands / products",
+    "translations": {
+      "Bulgarian": "Сравняване на цени между марки / продукти",
+      "Turkish": "Markalar / ürünler arasında fiyatları karşılaştırmak",
+      "Serbian": "Upoređivanje cena brendova / proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~3~pdxk3j7pd2d2": {
+    "source": "Compare ingredients across brands/ products",
+    "translations": {
+      "Bulgarian": "Сравняване на съставки между марки/продукти",
+      "Turkish": "Markalar / ürünler arasında içerikleri karşılaştırmak",
+      "Serbian": "Upoređivanje sastojaka brendova / proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~4~zohoym0647yd": {
+    "source": "Track price history for brands / products",
+    "translations": {
+      "Bulgarian": "Проследяване на ценовата история за марки / продукти",
+      "Turkish": "Markaların / ürünlerin fiyat geçmişini takip etmek",
+      "Serbian": "Praćenje istorije cena brendova / proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~5~z8rzj6gqrp23": {
+    "source": "Compare customer ratings & reviews across brands / products",
+    "translations": {
+      "Bulgarian": "Сравняване на клиентски оценки и отзиви между марки / продукти",
+      "Turkish": "Markalar / ürünler arasında müşteri puanlarını ve değerlendirmelerini karşılaştırmak",
+      "Serbian": "Upoređivanje ocena i recenzija kupaca brendova / proizvoda"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~6~4uzldagjbsdq": {
+    "source": "Compare pricing across stores / retailers",
+    "translations": {
+      "Bulgarian": "Сравняване на цени между магазини / търговци на дребно",
+      "Turkish": "Mağazalar / perakendeciler arasında fiyatları karşılaştırmak",
+      "Serbian": "Upoređivanje cena u različitim prodavnicama / maloprodajnim objektima"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~7~puup8kk4n3ln": {
+    "source": "Compare policies across stores / retailers (e.g., shipping policy, return & refund policy)",
+    "translations": {
+      "Bulgarian": "Сравняване на условия между магазини / търговци на дребно (напр. политика за доставка, политика за връщане и възстановяване на суми)",
+      "Turkish": "Mağazalar / perakendeciler arasındaki politikaları karşılaştırmak (örn. gönderi politikası, iade ve geri ödeme politikası)",
+      "Serbian": "Upoređivanje pravila prodavnica / trgovaca (npr. politika isporuke, politika povrata i refundiranja)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~8~lxahe5wmco1a": {
+    "source": "Find deals / discounts / promo codes",
+    "translations": {
+      "Bulgarian": "Намиране на оферти / намаления / промо кодове",
+      "Turkish": "Fırsatları / indirimleri / promosyon kodlarını bulmak",
+      "Serbian": "Pronalaženje ponuda / popusta / promo kodova"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~9~zu7qmhiyzuq6": {
+    "source": "Decide which brands/ products to choose to best fit my needs",
+    "translations": {
+      "Bulgarian": "Решаване кои марки/продукти да избера, за да отговорят най-добре на моите нужди",
+      "Turkish": "İhtiyaçlarıma en uygun marka/ürünlere karar vermek",
+      "Serbian": "Odlučivanje koje brendove / proizvode izabrati da najbolje odgovaraju mojim potrebama"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~10~949lyvrm5bcd": {
+    "source": "Discover brands / products that I did not know of before",
+    "translations": {
+      "Bulgarian": "Откриване на марки / продукти, които не съм познавал/а преди",
+      "Turkish": "Daha önce bilmediğim markaları / ürünleri keşfetmek",
+      "Serbian": "Otkrivanje brendova / proizvoda za koje ranije nisam znao/la"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~11~j55uwbw4368e": {
+    "source": "Reorder my brands / products on time without me having to remember",
+    "translations": {
+      "Bulgarian": "Повторна поръчка на моите марки / продукти навреме, без да се налага да помня",
+      "Turkish": "Markalarımı / ürünlerimi, benim hatırlamam gerekmeden zamanında yeniden sipariş etmek",
+      "Serbian": "Ponovno naručivanje mojih brendova / proizvoda na vreme bez potrebe da pamtim"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~12~0avzw0a8b0tw": {
+    "source": "Contact customer service (e.g., to return / exchange an item, request refund, submit a complaint)",
+    "translations": {
+      "Bulgarian": "Свързване с обслужване на клиенти (напр. за връщане / замяна на артикул, заявка за възстановяване на сума, подаване на жалба)",
+      "Turkish": "Müşteri hizmetleriyle iletişime geçmek (örn. bir ürünü iade etmek / değiştirmek, geri ödeme istemek, şikayette bulunmak)",
+      "Serbian": "Kontaktiranje korisničke službe (npr. radi povrata / zamene artikla, zahteva za povraćaj novca, podnošenja žalbe)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~13~mnhla7wotlcn": {
+    "source": "Identify where to buy the product/ brand (in which store)",
+    "translations": {
+      "Bulgarian": "Посочете къде да закупите продукта/марката (в кой магазин)",
+      "Turkish": "Ürünün/markanın nereden satın alınacağını belirlemek (hangi mağazadan)",
+      "Serbian": "Identifikujte gde se proizvod/brend može kupiti (u kojoj prodavnici)"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~OTH~k0hdqfk1cokg": {
+    "source": "Others",
+    "translations": {
+      "Bulgarian": "Други",
+      "Turkish": "Diğer",
+      "Serbian": "Ostalo"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "AI3~NONE~c2t8yh2h0cvc": {
+    "source": "None of the above",
+    "translations": {
+      "Bulgarian": "Никое от посочените по-горе",
+      "Turkish": "Hiçbiri",
+      "Serbian": "Ništa od navedenog"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "EDU~nvjtvyka5may": {
+    "source": "What is your highest education level?",
+    "translations": {
+      "Bulgarian": "Какво е вашето най-високо образование?",
+      "Turkish": "En yüksek eğitim seviyeniz nedir?",
+      "Serbian": "Koji je Vaš najviši nivo obrazovanja?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "EDU~1~110sg3dkz7fd": {
+    "source": "basic",
+    "translations": {
+      "Bulgarian": "основно",
+      "Turkish": "temel",
+      "Serbian": "osnovno"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "EDU~2~zms75462jazb": {
+    "source": "low",
+    "translations": {
+      "Bulgarian": "ниско",
+      "Turkish": "düşük",
+      "Serbian": "nisko"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "EDU~3~scj0o16dmqk8": {
+    "source": "middle",
+    "translations": {
+      "Bulgarian": "средно",
+      "Turkish": "orta",
+      "Serbian": "srednje"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "EDU~4~fcun1kq6cug6": {
+    "source": "high",
+    "translations": {
+      "Bulgarian": "високо",
+      "Turkish": "yüksek",
+      "Serbian": "visoko"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "EDU~5~oypbpqk9w8ty": {
+    "source": "university",
+    "translations": {
+      "Bulgarian": "висше",
+      "Turkish": "üniversite",
+      "Serbian": "univerzitet"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OCCU~gd7znurmazqk": {
+    "source": "What is your occupation?",
+    "translations": {
+      "Bulgarian": "Каква е вашата професия?",
+      "Turkish": "Mesleğiniz nedir?",
+      "Serbian": "Koje je Vaše zanimanje?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OCCU~1~pikjbl1ue0x7": {
+    "source": "Full time employee",
+    "translations": {
+      "Bulgarian": "Работещ на пълен работен ден",
+      "Turkish": "Tam zamanlı çalışan",
+      "Serbian": "Zaposleni sa punim radnim vremenom"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OCCU~2~0j5715dug4o5": {
+    "source": "Part time employee",
+    "translations": {
+      "Bulgarian": "Работещ на непълен работен ден",
+      "Turkish": "Yarı zamanlı çalışan",
+      "Serbian": "Zaposleni sa skraćenim radnim vremenom"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OCCU~3~dphrlngvrkjz": {
+    "source": "Employed Pensioner",
+    "translations": {
+      "Bulgarian": "Работещ пенсионер",
+      "Turkish": "Çalışan emekli",
+      "Serbian": "Zaposleni penzioner"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OCCU~4~ab56nbmrnxek": {
+    "source": "Unemployed pensioner",
+    "translations": {
+      "Bulgarian": "Безработен пенсионер",
+      "Turkish": "Çalışmayan emekli",
+      "Serbian": "Nezaposleni penzioner"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~qsu1h6ru13rx": {
+    "source": "Which income range describes your monthly household income?",
+    "translations": {
+      "Bulgarian": "Кой диапазон описва месечния доход на вашето домакинство?",
+      "Turkish": "Hanehalkı aylık geliriniz hangi aralıktadır?",
+      "Serbian": "Koji raspon prihoda opisuje mesečne prihode Vašeg domaćinstva?"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~1~24cpeubd4cjh": {
+    "source": "Up to 1000 euro",
+    "translations": {
+      "Bulgarian": "До 1000 евро",
+      "Turkish": "1000 euro'ya kadar",
+      "Serbian": "Do 1000 evra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~2~udjd6orprikx": {
+    "source": "1001-2000 euro",
+    "translations": {
+      "Bulgarian": "1001-2000 евро",
+      "Turkish": "1001-2000 euro",
+      "Serbian": "1001-2000 evra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~3~868qfvssi9ol": {
+    "source": "2001-3000 euro",
+    "translations": {
+      "Bulgarian": "2001-3000 евро",
+      "Turkish": "2001-3000 euro",
+      "Serbian": "2001-3000 evra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~4~11ah4421jvl8": {
+    "source": "3001-4000 euro",
+    "translations": {
+      "Bulgarian": "3001-4000 евро",
+      "Turkish": "3001-4000 euro",
+      "Serbian": "3001-4000 evra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~5~olnju6jvb44g": {
+    "source": "4001-5000 euro",
+    "translations": {
+      "Bulgarian": "4001-5000 евро",
+      "Turkish": "4001-5000 euro",
+      "Serbian": "4001-5000 evra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~6~yao9r2qt6use": {
+    "source": "5001-10000 euro",
+    "translations": {
+      "Bulgarian": "5001-10000 евро",
+      "Turkish": "5001-10000 euro",
+      "Serbian": "5001-10000 evra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~7~j24yq26rk9hu": {
+    "source": "10001-15000 euro",
+    "translations": {
+      "Bulgarian": "10001-15000 евро",
+      "Turkish": "10001-15000 euro",
+      "Serbian": "10001-15000 evra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~8~4ambqx7nax78": {
+    "source": "15001-20000 euro",
+    "translations": {
+      "Bulgarian": "15001-20000 евро",
+      "Turkish": "15001-20000 euro",
+      "Serbian": "15001-20000 evra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "INCOME~9~thhocrxblqe9": {
+    "source": "Above 20000 euro",
+    "translations": {
+      "Bulgarian": "Над 20000 евро",
+      "Turkish": "20000 euro üzeri",
+      "Serbian": "Preko 20000 evra"
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "MissingAnswer~kna4jprsrxob": {
+    "source": "Missing Answer(s).",
+    "translations": {
+      "Bulgarian": "Липсващ(и) отговор(и).",
+      "Turkish": "Eksik cevap(lar).",
+      "Serbian": "Nedostaje/u odgovor(i)."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "NotNumeric~wjai0stvyap8": {
+    "source": "Answer '{ANSWER}' is not numeric.",
+    "translations": {
+      "Bulgarian": "Отговорът '{ANSWER}' не е число.",
+      "Turkish": "'{ANSWER}' yanıtı sayısal değil.",
+      "Serbian": "Odgovor '{ANSWER}' nije numerička vrednost."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "NotInteger~2sef9gse6omc": {
+    "source": "Answer '{ANSWER}' is not an integer value.",
+    "translations": {
+      "Bulgarian": "Отговорът '{ANSWER}' не е цяло число.",
+      "Turkish": "'{ANSWER}' yanıtı bir tamsayı değil.",
+      "Serbian": "Odgovor '{ANSWER}' nije ceo broj."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "NotDate~pelnahi0snhm": {
+    "source": "Answer '{ANSWER}' is not a valid Date/Time.",
+    "translations": {
+      "Bulgarian": "Отговорът '{ANSWER}' не е валидна дата/час.",
+      "Turkish": "'{ANSWER}' yanıtı geçerli bir Tarih/Saat değil.",
+      "Serbian": "Odgovor '{ANSWER}' nije važeći datum/vreme."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "NotInRange~ha1xmdqs28wp": {
+    "source": "Answer '{ANSWER}' is not in range '{RANGE}'.",
+    "translations": {
+      "Bulgarian": "Отговорът '{ANSWER}' не е в диапазона '{RANGE}'.",
+      "Turkish": "'{ANSWER}' yanıtı '{RANGE}' aralığında değil.",
+      "Serbian": "Odgovor '{ANSWER}' nije u opsegu '{RANGE}'."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "NotSingleAnswer~76t7onc7bnl6": {
+    "source": "Only one answer is allowed.",
+    "translations": {
+      "Bulgarian": "Разрешен е само един отговор.",
+      "Turkish": "Yalnızca bir yanıta izin verilir.",
+      "Serbian": "Dozvoljen je samo jedan odgovor."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TooFewAnswers~iokx2kwt3suk": {
+    "source": "There are too few answers, at least {MINANSWERS} are required.",
+    "translations": {
+      "Bulgarian": "Отговорите са твърде малко, изискват се поне {MINANSWERS}.",
+      "Turkish": "Çok az yanıt var, en az {MINANSWERS} yanıt gerekiyor.",
+      "Serbian": "Broj odgovora je premali, potrebno je najmanje {MINANSWERS}."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TooManyAnswers~a9if4lk0xise": {
+    "source": "There are too many answers, only {MAXANSWERS} are allowed.",
+    "translations": {
+      "Bulgarian": "Отговорите са твърде много, разрешени са само {MAXANSWERS}.",
+      "Turkish": "Çok fazla yanıt var, yalnızca {MAXANSWERS} yanıta izin verilir.",
+      "Serbian": "Broj odgovora je prevelik, dozvoljeno je najviše {MAXANSWERS}."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "CannotCombine~dnl9ozr3zbmf": {
+    "source": "Answer '{ANSWER}' ({CATEGORY}) cannot be combined with other answers.",
+    "translations": {
+      "Bulgarian": "Отговорът '{ANSWER}' ({CATEGORY}) не може да се комбинира с други отговори.",
+      "Turkish": "'{ANSWER}' ({CATEGORY}) yanıtı diğer yanıtlarla birleştirilemez.",
+      "Serbian": "Odgovor '{ANSWER}' ({CATEGORY}) se ne može kombinovati sa drugim odgovorima."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "OtherNotSelected~o1e86d4fe1wz": {
+    "source": "Answer '{ANSWER}' ({CATEGORY}) has a response but is not selected.",
+    "translations": {
+      "Bulgarian": "Отговорът '{ANSWER}' ({CATEGORY}) има въведен текст, но не е избран.",
+      "Turkish": "'{ANSWER}' ({CATEGORY}) yanıtı bir metin içeriyor ancak seçilmemiş.",
+      "Serbian": "Odgovor '{ANSWER}' ({CATEGORY}) ima unet tekst, ali nije izabran."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "InvalidText~mi53lxhgrtba": {
+    "source": "Answer '{ANSWER}' is not valid.",
+    "translations": {
+      "Bulgarian": "Отговорът '{ANSWER}' е невалиден.",
+      "Turkish": "'{ANSWER}' yanıtı geçerli değil.",
+      "Serbian": "Odgovor '{ANSWER}' nije važeći."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "InvalidText2~08dh24af2emt": {
+    "source": "Answer is not valid.",
+    "translations": {
+      "Bulgarian": "Отговорът е невалиден.",
+      "Turkish": "Yanıt geçerli değil.",
+      "Serbian": "Odgovor nije važeći."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TooLittleText~p7ntig1tl1ib": {
+    "source": "The answer does not have enough text, current length is {LENGTH}, minimum is {MINLENGTH}.",
+    "translations": {
+      "Bulgarian": "Отговорът няма достатъчно текст, текущата дължина е {LENGTH}, минимумът е {MINLENGTH}.",
+      "Turkish": "Yanıt yeterli metin içermiyor, mevcut uzunluk {LENGTH}, minimum uzunluk {MINLENGTH} olmalıdır.",
+      "Serbian": "Odgovor nema dovoljno teksta, trenutna dužina je {LENGTH}, minimum je {MINLENGTH}."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TooMuchText~cwd9uiqak5l0": {
+    "source": "The answer has too much text, current length is {LENGTH}, maximum is {MAXLENGTH}.",
+    "translations": {
+      "Bulgarian": "Отговорът съдържа твърде много текст, текущата дължина е {LENGTH}, максимумът е {MAXLENGTH}.",
+      "Turkish": "Yanıt çok fazla metin içeriyor, mevcut uzunluk {LENGTH}, maksimum uzunluk {MAXLENGTH} olmalıdır.",
+      "Serbian": "Odgovor ima previše teksta, trenutna dužina je {LENGTH}, maksimum je {MAXLENGTH}."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "PlayerNavigationDisabled~sky178em8ybj": {
+    "source": "You have used the browser buttons, please use the Next/Previous buttons below.",
+    "translations": {
+      "Bulgarian": "Използвахте бутоните на браузъра, моля, използвайте бутоните Напред/Назад по-долу.",
+      "Turkish": "Tarayıcı düğmelerini kullandınız, lütfen aşağıdaki İleri/Geri düğmelerini kullanın.",
+      "Serbian": "Koristili ste dugmad pretraživača, molimo koristite dugmad Sledeće/Prethodno ispod."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionMissingAnswer~sysg6iaxlnd0": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): Missing answer(s).",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Липсващ(и) отговор(и).",
+      "Turkish": "'{QUESTION}' sorusu ({QUESTION_NUMBER}): Eksik cevap(lar).",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Nedostaje/u odgovor(i)."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionNotNumeric~pibzxlzkt30e": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): Answer '{ANSWER}' is not numeric.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Отговорът '{ANSWER}' не е в числов формат.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): '{ANSWER}' yanıtı sayısal değil.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Odgovor '{ANSWER}' nije numerički."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionNotInteger~ofxym2h86ob6": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): Answer '{ANSWER}' is not an integer value.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Отговорът '{ANSWER}' не е цяло число.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): '{ANSWER}' yanıtı bir tam sayı değil.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Odgovor '{ANSWER}' nije cela vrednost."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionNotDate~tmfi2jfi3222": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): Answer '{ANSWER}' is not a valid Date/Time.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Отговорът '{ANSWER}' не е валидна дата/час.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): '{ANSWER}' yanıtı geçerli bir Tarih/Saat değil.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Odgovor '{ANSWER}' nije važeći datum/vreme."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionNotInRange~pf7kbjwz75i7": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): Answer '{ANSWER}' is not in range '{RANGE}'.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Отговорът '{ANSWER}' е извън диапазона '{RANGE}'.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): '{ANSWER}' yanıtı '{RANGE}' aralığında değil.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Odgovor '{ANSWER}' nije u opsegu '{RANGE}'."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionNotSingleAnswer~qjlx0vc5mg47": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): Only one answer is allowed.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Позволен е само един отговор.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): Yalnızca bir yanıta izin verilir.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Dozvoljen je samo jedan odgovor."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionTooFewAnswers~8wi41jad77md": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): There are too few answers, at least {MINANSWERS} are required.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Избрани са твърде малко отговори, изискват се поне {MINANSWERS}.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): Çok az yanıt var, en az {MINANSWERS} yanıt gereklidir.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Ima premalo odgovora, potrebno je najmanje {MINANSWERS}."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionTooManyAnswers~j7lqt65ybchl": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): There are too many answers, only {MAXANSWERS} are allowed.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Избрани са твърде много отговори, позволени са най-много {MAXANSWERS}.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): Çok fazla yanıt var, yalnızca {MAXANSWERS} yanıta izin verilir.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Ima previše odgovora, dozvoljeno je najviše {MAXANSWERS}."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionCannotCombine~xzf36oaybc5d": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): Answer '{ANSWER}' ({CATEGORY}) cannot be combined with other answers.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Отговорът '{ANSWER}' ({CATEGORY}) не може да се комбинира с други отговори.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): '{ANSWER}' ({CATEGORY}) yanıtı diğer yanıtlarla birleştirilemez.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Odgovor '{ANSWER}' ({CATEGORY}) se ne može kombinovati sa drugim odgovorima."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionOtherNotSelected~z39dheg25w0t": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): Answer '{ANSWER}' ({CATEGORY}) has a response but it is not selected.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Отговорът '{ANSWER}' ({CATEGORY}) има въведен текст, но не е избран.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): '{ANSWER}' ({CATEGORY}) yanıtı bir metin içeriyor ancak seçilmemiş.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Odgovor '{ANSWER}' ({CATEGORY}) ima unet tekst, ali nije izabran."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionInvalidText~os8tcezgw99o": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): Answer '{ANSWER}' is not valid.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Отговорът '{ANSWER}' е невалиден.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): '{ANSWER}' yanıtı geçerli değil.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Odgovor '{ANSWER}' nije važeći."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionTooLittleText~1jecirg90yug": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): The answer does not have enough text, current length is {LENGTH}, minimum is {MINLENGTH}.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Отговорът не съдържа достатъчно текст, текущата дължина е {LENGTH}, а минималната е {MINLENGTH}.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): Yanıt yeterli uzunlukta değil, mevcut uzunluk {LENGTH}, minimum uzunluk {MINLENGTH}.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Odgovor nema dovoljno teksta, trenutna dužina je {LENGTH}, minimum je {MINLENGTH}."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionTooMuchText~66414jhjkvx9": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): The answer has too much text, current length is {LENGTH}, maximum is {MAXLENGTH}.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Отговорът съдържа твърде много текст, текущата дължина е {LENGTH}, а максималната е {MAXLENGTH}.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): Yanıt çok uzun, mevcut uzunluk {LENGTH}, maksimum uzunluk {MAXLENGTH}.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Odgovor ima previše teksta, trenutna dužina je {LENGTH}, maksimum je {MAXLENGTH}."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "ThousandsSeparator~chtm97cajcv5": {
+    "source": "The thousands separator character is not allowed.",
+    "translations": {
+      "Bulgarian": "Знакът за хилядни не е разрешен.",
+      "Turkish": "Binlik ayırıcı karakterine izin verilmez.",
+      "Serbian": "Znak za razdvajanje hiljada nije dozvoljen."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "QuestionThousandsSeparator~67hv6vijitey": {
+    "source": "Question '{QUESTION}' ({QUESTION_NUMBER}): The thousands separator character is not allowed.",
+    "translations": {
+      "Bulgarian": "Въпрос '{QUESTION}' ({QUESTION_NUMBER}): Знакът за хилядни не е разрешен.",
+      "Turkish": "Soru '{QUESTION}' ({QUESTION_NUMBER}): Binlik ayırıcı karakterine izin verilmez.",
+      "Serbian": "Pitanje '{QUESTION}' ({QUESTION_NUMBER}): Znak za razdvajanje hiljada nije dozvoljen."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TooManyDecimalPlaces~uw5tth1ghjpf": {
+    "source": "The answer '{ANSWER}' has too many decimal places. The maximum is '{MAXLENGTH}'.",
+    "translations": {
+      "Bulgarian": "Отговорът '{ANSWER}' има твърде много десетични знаци. Максимумът е '{MAXLENGTH}'.",
+      "Turkish": "'{ANSWER}' yanıtı çok fazla ondalık basamağa sahip. Maksimum '{MAXLENGTH}' olabilir.",
+      "Serbian": "Odgovor '{ANSWER}' ima previše decimalnih mesta. Maksimum je '{MAXLENGTH}'."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  },
+  "TooManyDigits~5j2mp72nwnuy": {
+    "source": "The answer '{ANSWER}' has too many digits. The maximum is '{MAXLENGTH}'.",
+    "translations": {
+      "Bulgarian": "Отговорът '{ANSWER}' има твърде много цифри. Максимумът е '{MAXLENGTH}'.",
+      "Turkish": "'{ANSWER}' yanıtı çok fazla rakam içeriyor. Maksimum '{MAXLENGTH}' olabilir.",
+      "Serbian": "Odgovor '{ANSWER}' ima previše cifara. Maksimum je '{MAXLENGTH}'."
+    },
+    "models": {
+      "Bulgarian": "gemini-3.5-flash-lite",
+      "Turkish": "gemini-3.5-flash-lite",
+      "Serbian": "gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "target_language": "Serbian",
+    "model": "gemini-3.5-flash-lite",
+    "batch_size": 20,
+    "max_retries": 3,
+    "retry_initial_delay": 2
+}
